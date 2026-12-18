@@ -10,3 +10,15 @@ main:
     url: "/ec440/spring27/projects/"
   - title: "Piazza"
     url: "https://piazza.com/bu/spring2027/ec440"
+
+fall25:
+  - title: "Syllabus"
+    url: "/ec440/fall25/"
+  - title: "Schedule"
+    url: "/ec440/fall25/lectures"
+  - title: "Homework"
+    url: "/ec440/fall25/homework/"
+  - title: "Projects"
+    url: "/ec440/fall25/projects/"
+  - title: "Piazza"
+    url: "https://piazza.com/bu/fall2025/ec440/home"
