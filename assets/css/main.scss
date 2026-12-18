@@ -1,0 +1,157 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+    
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+@import "minimal-mistakes";
+
+
+
+.page__content {
+  p,
+  li,
+  dl {
+    font-size: 0.9em;
+  }
+}
+
+// .site-title {
+//   color: #000 !important;   /* override the theme’s gray */
+// }
+
+@media (min-width: 80em) {
+
+  .author__avatar {
+    display: table-cell;
+    vertical-align: top;
+    width: 100px;
+    height: 100px;
+  
+    @include breakpoint($large) {
+      display: block;
+      width: auto;
+      height: auto;
+    }
+  
+    img {
+      max-width: 200px;
+      border-radius: 50%;
+  
+      @include breakpoint($large) {
+        padding: 5px;
+        border: 1px solid $border-color;
+      }
+    }
+  }
+}
+
+.author__name {
+  font-size: 3em;        /* tweak to taste */
+  font-weight: 700;
+  color: #000 !important;
+  text-align: center;
+  margin-bottom: 0;
+  line-height: 1.1;
+  pointer-events: none; 
+  cursor: default; 
+}
+
+
+.author__avatar a     { pointer-events: none; cursor: none; }
+
+/* 2 ▸ centre the role line (“Assistant Professor”) */
+.author__bio {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.1;
+  // font-size: 0.9em;
+}
+
+/* 3 ▸ keep the icon list left-aligned but give it a little indent */
+.author__links {            /* UL element */
+  padding-left: 0;          /* remove default bullet indent */
+  list-style: none;         /* hide bullets */
+  text-align: left;         /* left-align the list */
+}
+
+.author__links li {         /* each LI */
+  margin: 0.5rem 0;
+  display: block;            /* icon + text in one line */            
+}
+
+/* optional: keep sidebar max-width reasonable on very wide screens */
+.sidebar { max-width: 220px; }
+
+#main {
+  max-width: 1500px; /* Adjust to your desired content width */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// .sidebar img {
+//   display: block; /* Ensure the image is treated as a block-level element */
+//   margin: 0 auto; /* Center the image horizontally */
+// }
+
+.sidebar h3 {
+  margin: 0 auto;
+  max-width: 60%;
+}
+
+.sidebar a {
+  margin: 0 auto;
+  // max-width: 90%;
+}
+
+.left-img {  max-width: 20% !important; display: block; margin: 1 auto; }
+
+/* ---------- page-specific nav for ec440 ---------- */
+
+/* ---------- hide ec440 menu items by default ---------- */
+.masthead a[href*="/ec440/"],
+.masthead a[href*="piazza.com"] {
+  display: none !important;
+}
+
+/* --- ec440 page: replace the default site title text ------------------- */
+.ec440-page .site-title {
+  font-size: 0;            /* hide “Yigong Hu” */
+}
+
+.ec440-page .site-title::after {
+  content: "EC440: Introduction to Operating Systems";
+  font-size: 1rem;         /* tweak size */
+  font-weight: 700;
+  color: #000;             /* black */
+}
+
+/* ---------- ec440 navigation swap ------------------------------------ */
+
+/* 1  Hide course links everywhere */
+.masthead a[href*="/ec440/"],
+.masthead a[href*="piazza.com"] { display:none !important; }
+
+/* 2  Hide every masthead item on the ec440 page … */
+.ec440-page .masthead a          { display:none !important; }
+
+/* 3  … then re-show: the site title + the five course links */
+.ec440-page .masthead  a.site-title,          /* <-- keep the title link  */
+.ec440-page .masthead  a[href*="/ec440/"],
+.ec440-page .masthead  a[href*="piazza.com"]  { display:inline-block !important; }
+/* ---------- ec440 schedule table ------------------------------------- */
+
+/* Project milestones stand out from the routine holiday notices. */
+.schedule-table .note-alert {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.schedule-table .quiz-tag {
+  white-space: nowrap;
+  font-weight: 600;
+}

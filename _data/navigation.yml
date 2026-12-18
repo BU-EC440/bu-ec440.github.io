@@ -1,0 +1,12 @@
+main:
+  # ---------- ec440 page links ----------
+  - title: "Syllabus"
+    url: "/ec440/spring27/"
+  - title: "Schedule"
+    url: "/ec440/spring27/lectures"
+  - title: "Homework"
+    url: "/ec440/spring27/homework/"
+  - title: "Projects"
+    url: "/ec440/spring27/projects/"
+  - title: "Piazza"
+    url: "https://piazza.com/bu/spring2027/ec440"
