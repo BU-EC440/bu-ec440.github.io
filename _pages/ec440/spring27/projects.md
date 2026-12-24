@@ -26,18 +26,19 @@ Pintos was originally developed at Stanford by Ben Pfaff blp@cs.stanford.edu to 
 
 There are five labs in total. Lab0 is designed to prepare you for the later projects and practice your GDB ability, so it is intentionally much simpler than the remaining projects. In Lab1 - 4, you will extend Pintos in different dimensions and make it more robust and powerful.
 
-| Project  | Release | Due | Content | Point |
+| Project  | Release | Due | Content | Weight (of final grade) |
 |----------------| ----------------| ----------------|
-| [Lab 0: Getting Real](./projects/lab/lab0.md) | 01/20 | 02/05 11:59 PM EST | Bootstrap Pintos | 6 |
-| [Lab 1: Threads](./projects/lab/lab1.md) | 02/03 | 03/01 11:59 PM EST | Kernel Threads Scheduling | 12 |
-| [Lab 2: User Programs](./projects/lab/lab2.md) | 03/01 | 04/02 11:59 PM EDT |  User programs, System calls | 12 |
-| [Lab 3a: Virtual Memory](./projects/lab/lab3.md)  | 03/24 | 04/21 11:59 PM EDT |  Demand Paging | 13 |
-| [Lab 3b: Mmap Files](./projects/lab/lab3b.md) | 04/02 | 04/29 11:59 PM EDT | MMap Files | 12 |
-| [(Optional) Lab4: File Systems](./projects/lab/lab4.md) | 04/07 |  05/07 11:59 PM EDT  | File System | 20 | 
+| [Lab 0: Getting Real](./projects/lab/lab0.md) | 01/20 | 02/05 11:59 PM EST | Bootstrap Pintos | 4% |
+| [Lab 1: Threads](./projects/lab/lab1.md) | 02/03 | 02/26 11:59 PM EST | Kernel Threads Scheduling | 10% |
+| [Lab 2: User Programs](./projects/lab/lab2.md) | 02/26 | 03/26 11:59 PM EDT |  User programs, System calls | 13% |
+| [Lab 3: Virtual Memory](./projects/lab/lab3.md)  | 03/22 | 04/21 11:59 PM EDT |  Demand Paging ([Part A](./projects/lab/lab3.md)), MMap Files ([Part B](./projects/lab/lab3b.md)) | 14% |
+| [Lab 4: File Systems](./projects/lab/lab4.md) | 04/07 |  05/07 11:59 PM EDT  | File System | 14% |
 
-In each lab, we will provide all the test cases to support your local development. After the deadline, the same test cases will be used to grade your submissions. Rest assured, your teaching assistants will not trick you with obscure corner cases designed to lower your scores.
+All labs are required. Together they make up 55% of your final grade. Lab 3 has two parts, demand paging (Part A) and memory-mapped files (Part B), with a single deadline.
 
-However, we encourage you to write high-quality code and efficient algorithms. Therefore, 30% of your score will be based on the quality of your design document and code. We will provide document templates to help you limit your document to a concise length of a few hundred words.
+In each lab, we will provide the public test cases to support your local development. After the deadline, we also run hidden test cases. They test the same features as the public tests in different ways, so if your code really works, it passes them too.
+
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), every student has an individual oral check with a TA on your team's design and code. We publish the design questions when each lab is released, so you can prepare.
 
 ## Important Documentation
 
@@ -53,7 +54,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 
 ## Groups
 
-Lab 0 is an individual project. From Lab 1 and onwards, you can work in groups of 1-3 people. We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins!
+Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! Sign up your team by the Lab 1 release (02/03) so we can create your team repository (see [Getting Started](#getting-started)).
 
 
 
@@ -61,11 +62,18 @@ Lab 0 is an individual project. From Lab 1 and onwards, you can work in groups o
 
 Before you can compile and develop on Pintos, please read the [setup guide](./projects/setup.md) to setup the toolchain properly.
 
-To get started, you need to clone the [Pintos repository](https://github.com/yigonghu/ec440-pintos.git) we provided.
+We create a private GitHub repository for you in the [BU-EC440](https://github.com/BU-EC440) organization, with the Pintos starter code already in it. You do all your work and hand-in branches there.
+
+* **Lab 0 (individual).** In the first week (by 01/22), submit your GitHub username through the [GitHub username form](https://docs.google.com/forms/d/e/1FAIpQLSfbLrrHcMDZkOxgiBNzmi6X4ZZH1sU3wvWZJIkw1d4BvjD8lA/viewform). We create the repository <span style="color:Crimson">`BU-EC440/s27-lab0-<username>`</span> and send you an invitation. Accept it from your email or from [github.com/BU-EC440](https://github.com/BU-EC440).
+* **Labs 1–4 (team).** Once your team is formed, one member submits the team through the [team sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSfZZos3VgjfdDTZOP2ML74t-mwCiJLAu2HJIr-ClL7akMH_DQ/viewform) by the Lab 1 release (02/03). We create one team repository <span style="color:Crimson">`BU-EC440/s27-pintos-<team>`</span> and invite every member.
+
+Then clone your repository, for example:
 
 ```
-$ git clone https://github.com/yigonghu/ec440-pintos.git
+$ git clone git@github.com:BU-EC440/s27-lab0-<username>.git pintos
 ```
+
+Keep your repository private: do not fork it into a public repository or copy your code anywhere public.
 
 After your toolchain is ready, you can do a quick test. 
 
@@ -114,17 +122,17 @@ We will be using Git for version control in the class. If you are new to Git, th
 
 ## Grading
 
-We will grade your assignments based on test results (70% of your grade) as well as design quality (30% of your grade). Note that the testing grades are fully automated. So please turn in working code or there is no credit. The [grading policy page](./projects/grading.md) lists detailed information about how grading is done.
+Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and an individual oral check (40%). If you cannot explain your team's code in the oral check, you get 0 for the whole lab, tests included. Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code. If you fail it, you get 0 for Lab 0. The testing grades are fully automated, so please turn in working code or there is no credit. The [grading policy page](./projects/grading.md) lists detailed information about how grading is done.
 
 ## Submission 
 
-We will be using Gradescope (course link TBD) to distribute and collect assignments. To submit your project, upload your code as a zip file to Gradescope before the deadline. Ensure your submission includes all required files and adheres to the submission guidelines provided. Detailed submission instructions are available on each lab's page. Late submissions will be managed according to the late policy outlined below.
+All labs, Lab 0 included, are submitted through GitHub. We take a snapshot of your repository at the deadline and grade the code in the lab's hand-in branch: <span style="color:Crimson;">**lab0-handin**</span>, <span style="color:Crimson;">**lab1-handin**</span>, and so on. Commit and push your changes before the deadline. If you push to the hand-in branch after the deadline, we grade your last push and count it as late. Detailed submission instructions are on each lab's requirements page. Late submissions are handled by the late policy below.
 
 ## Late Policies
 
-By default, each team will be given a 6-day late-tokens in total that can spread in the four labs. It can be used for team members to prepare interviews, attend conferences, etc. When you use the grace period tokens, you just need to let us know how much of the token you want to use. We won’t be asking why. We strongly recommend you to reserve these late tokens for use in later labs (especially lab 3 and lab4), which are much more challenging than earlier labs.
+Each team has 6 days (144 hours) of late tokens in total, which you can spread across Labs 1–4. You can use them for anything, such as interviews or conferences, and we won't ask why. You do not need to fill out any form or tell us in advance: if you push to a lab's hand-in branch after the deadline, we grade your last push and deduct the late time from your team's tokens automatically. Late time is counted in hours and rounded up; for example, 2 hours 10 minutes late uses 3 hours. Do not push to the hand-in branch after you are done, or the new push counts as late. We strongly recommend that you save your late tokens for the later labs (especially Lab 3 and Lab 4), which are much more challenging than the earlier ones.
 
-Late submissions without or exceeding grace period will receive penalties as follows: 1 day late, 15% deduction; 2 days late, 30% deduction; 3 days late, 60% deduction; after 4 days, no credit.
+Lab 0 is an individual lab and cannot use late tokens: a late Lab 0 gets the penalties below directly. For Labs 1–4, once your team's late tokens run out, late submissions receive penalties as follows: 1 day late, 10% deduction; 2 days late, 30% deduction; 3 days late, 60% deduction; after 4 days, no credit.
 
 ## Cheating and Collaboration
 

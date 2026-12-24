@@ -8,25 +8,25 @@ layout: single
 
 # Submission Instruction
 
-In this assignment, you will complete the second part of Pintos virtual memory enhancements. You will continue working in the vm directory for this project. You need to hand in your code for this lab in a branch called <span style="color:Crimson;">**lab3b-handin**</span>. Create this branch with <span style="color:Crimson;">**git checkout -b lab3b-handin lab3a-handin**</span>.
+In Part B, you will complete the second part of Pintos virtual memory enhancements. You will continue working in the vm directory. Part B has the same deadline as Part A: submit both parts together in the <span style="color:Crimson;">**lab3-handin**</span> branch, as described in the [Part A requirements](./lab3_requirement.md).
 
-We will collect your solution automatically through GitHub by taking a snapshot by the deadline. Thus, be sure to commit your changes and do a git push to GitHub, especially in the last few minutes! Your submission must reside in a branch called <span style="color:Crimson;">**lab3b-handin**</span>. If you are developing in other branches, in the end, don't forget to merge changes from that branch to the <span style="color:Crimson;">**lab3b-handin**</span> branch.
+We will collect your solution automatically through GitHub by taking a snapshot by the deadline. Thus, be sure to commit your changes and do a git push to GitHub, especially in the last few minutes! Your submission must reside in a branch called <span style="color:Crimson;">**lab3-handin**</span>. If you are developing in other branches, in the end, don't forget to merge changes from that branch to the <span style="color:Crimson;">**lab3-handin**</span> branch.
 
-If you decide to use the late hour tokens, fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfek8f-BzKP1xjB7lPDvF2TgF7cU4qXsgP20j7yVSQc-XEh9g/viewform?usp=publish-editor) before the deadline, so that we won't be collecting and grading your solution immediately. When you finish (within the token limit), fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLScrP-d5SQaj7cinhHXcHAnx2wC8fLT1BkzFDw1spF6MikjA5Q/viewform?usp=publish-editor) again to indicate you are done. Don't forget to fill out the form for the second time to avoid leaking your late tokens.
+Late tokens for Lab 3 are deducted automatically, as described in the [Part A requirements](./lab3_requirement.md).
 
 
 # Requirements
 
-## Task 0: Design Document
+## Task 0: Prepare for the Oral Check
 
-* Download the [project 3b design document template](../lab/vm_part2.txt). Read through it to motivate your design and fill it in after you finish the project.
-* We recommend that you read the design document template before you start working on the project.
-* See section [Project Documentation](../reference/documentation.md), for a sample design document that goes along with a fictitious project.
+* Download the [Part B design questions](../lab/vm_part2.txt). You do not submit written answers. Instead, the TA asks you these questions in your individual oral check.
+* Read the questions before you start working on the lab. They point out the design decisions you need to make.
+* See section [Project Documentation](../reference/documentation.md) for sample answers for a fictitious project.
 
 <div class="notice--success" markdown="1">
 **Hint**
 
-<span style="color:green;">**Here are all the tests you need to pass to get a full score in Lab3b.**</span>
+<span style="color:green;">**Here are all the tests you need to pass to get a full score on the public tests of Part B.**</span>
 
 1. <span style="color:green;">**All tests in**</span> `tests/userprog`
 2. <span style="color:green;">**All tests in**</span> `tests/filesys/base`

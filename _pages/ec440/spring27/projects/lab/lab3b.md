@@ -6,11 +6,13 @@ classes: ec440-page
 layout: single
 ---
 
-# Lab3a: MMAP
+# Lab 3 Part B: Memory-Mapped Files
+
+This is the second part of [Lab 3](./lab3.md). It has the same deadline as Part A, and you submit both parts together.
 
 Here are the sections in this chapter:
 
-* [Project 3b Requirements](./lab3b_requirement.md)
+* [Part B Requirements](./lab3b_requirement.md)
 
 * [FAQ](./lab3b_faq.md)
 

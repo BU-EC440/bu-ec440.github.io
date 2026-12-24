@@ -1,6 +1,6 @@
           +----------------------------+
           | EC 440                     |
-          | PROJECT 3a: VIRTUAL MEMORY |
+          | LAB 3A: DEMAND PAGING      |
           | DESIGN DOCUMENT            |
           +----------------------------+
 

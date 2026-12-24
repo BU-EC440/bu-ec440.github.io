@@ -7,13 +7,13 @@ layout: single
 ---
 
 # Submission Instruction
-We will be using [GitHub classroom](https://classroom.github.com/a/kYV5Orqs) to distribute and collect assignments. You do not have to do anything special to submit your project. We will use a snapshot of your GitHub repository as it exists at the deadline, and grade that version. You can still make changes to your repository after the deadline. But we will be only using the snapshot of your code as of the deadline.
+You work in your team repository <span style="color:Crimson;">**BU-EC440/s27-pintos-&lt;team&gt;**</span>, which we create after your team signs up (see [Getting Started](/ec440/spring27/projects/#getting-started)). You will use the same repository for Labs 1–4. You do not have to do anything special to submit your project. We will use a snapshot of your GitHub repository as it exists at the deadline, and grade that version. If you push to the hand-in branch after the deadline, we grade your last push and count it as late (see below).
 
 We will collect your solution automatically through GitHub by taking a snapshot by the deadline. Thus, be sure to commit your changes and do a <span style="color:Crimson;">**git push**</span> to GitHub, especially in the last few minutes! <span style="color:Crimson;">**Your submission must reside in a branch called lab1-handin**</span>. You can create this branch with <span style="color:Crimson;">**git checkout -b lab1-handin**</span>. You can use other branches (e.g., <span style="color:Crimson;">**main**</span> or <span style="color:Crimson;">**lab1-dev**</span>) during development, but be sure to sync these changes to the submission branch with <span style="color:Crimson;">**git checkout lab1-handin**</span> then <span style="color:Crimson;">**git merge \<branch_name\>**</span>.
 
 Double check that your submission resides in the correct branch <span style="color:Crimson;">**lab1-handin**</span> (note the middle part is a dash -, not underscore) by the deadline. Using a different branch name will result in failure to collect and grade your submission in time.
 
-If you decide to use the late hour tokens, fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSci8AO4w-q_S-yxs4dTtt2ulYwnJl2aHqHc8tVWlJsfCuZAGA/viewform?usp=header) before the deadline, so that we won't be collecting and grading your solution immediately. When you finish (within the token limit), fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfEN3MpgJ0FnWwg12-JK73pmQThRSpsGvV8wfmZTXl78vSIPg/viewform?usp=header) to indicate you are done. <span style="color:Crimson;">**Don't forget to fill out the form for the second time to avoid leaking your late tokens.**</span>
+**Late submission.** You do not need to fill out any form to use late tokens. If you push to <span style="color:Crimson;">**lab1-handin**</span> after the deadline, we grade the last version you pushed and deduct the late time from your team's late tokens automatically, counted in hours and rounded up (for example, 2 hours 10 minutes late uses 3 hours). <span style="color:Crimson;">**Do not push to the hand-in branch after you are done**</span>, or the new push counts as late. See the [late policy](/ec440/spring27/projects/#late-policies).
 
 
 # Project 1 Requirement 
@@ -31,11 +31,11 @@ Then you can add full support for priority scheduling in Exercise 2.1 by conside
 Then you can tackle either Exercise 3.1 first or Exercise 2.2 first.
 
 
-## Task 0: Design Document
+## Task 0: Prepare for the Oral Check
 
-* Download the [project 1 design document template](./threads.tmpl.txt). Read through it to motivate your design and fill it in after you finish the project.
-* We recommend that you read the design document template before you start working on the project.
-* See section [Project Documentation](../reference/documentation.md), for a sample design document that goes along with a fictitious project.
+* Download the [design questions](./threads.tmpl.txt). You do not submit written answers. Instead, the TA asks you these questions in your individual oral check.
+* Read the questions before you start working on the lab. They point out the design decisions you need to make.
+* See section [Project Documentation](../reference/documentation.md) for sample answers for a fictitious project.
 
 ## Task 1: Alarm Clock
 

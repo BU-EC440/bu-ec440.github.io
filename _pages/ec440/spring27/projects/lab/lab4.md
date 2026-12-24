@@ -8,12 +8,19 @@ layout: single
 
 # Project 4: File Systems
 
-Note: Lab 4 is not required all students. Students who are interested in understanding the internals of file systems in depth can optionally complete this lab and receive extra credits (a max of 30% of the project grade).
+Note: Lab 4 is required for all students.
 
 In the previous two assignments, you made extensive use of a file system without actually worrying about how it was implemented underneath. For this last assignment, you will improve the implementation of the file system. You will be working primarily in the filesys directory.
 
-You may build project 4 on top of project 2 or project 3. In either case, all of the functionality needed for project 2 must work in your filesys submission. If you build on project 3, then all of the project 3 functionality must work also, and you will need to edit filesys/Make.vars to enable VM functionality. You can receive up to 10% extra credit if you do enable VM. We ask that you hand in your code for this lab in a branch called lab4-handin. Depending on which project you plan to build on, create this branch with  <span style="color:Crimson;">git checkout -b lab4-handin lab2-handin or git checkout -b lab4-handin lab3-handin</span>.
+You may build project 4 on top of project 2 or project 3. In either case, all of the functionality needed for project 2 must work in your filesys submission. If you build on project 3, then all of the project 3 functionality must work also, and you will need to edit filesys/Make.vars to enable VM functionality. We ask that you hand in your code for this lab in a branch called lab4-handin. Depending on which project you plan to build on, create this branch with  <span style="color:Crimson;">git checkout -b lab4-handin lab2-handin or git checkout -b lab4-handin lab3-handin</span>.
 
+
+# Submission Instruction
+
+We will collect your solution automatically through GitHub by taking a snapshot by the deadline. Thus, be sure to commit your changes and do a git push to GitHub, especially in the last few minutes! Your submission must reside in a branch called <span style="color:Crimson;">**lab4-handin**</span>. If you are developing in other branches, in the end, don't forget to merge changes from that branch to the <span style="color:Crimson;">**lab4-handin**</span> branch.
+Double check that your submission resides in the correct branch <span style="color:Crimson;">**lab4-handin**</span> (note the middle part is a dash -, not underscore) by the deadline. Using a different branch name will result in failure to collect and grade your submission in time.
+
+**Late submission.** You do not need to fill out any form to use late tokens. If you push to <span style="color:Crimson;">**lab4-handin**</span> after the deadline, we grade the last version you pushed and deduct the late time from your team's late tokens automatically, counted in hours and rounded up (for example, 2 hours 10 minutes late uses 3 hours). <span style="color:Crimson;">**Do not push to the hand-in branch after you are done**</span>, or the new push counts as late. See the [late policy](/ec440/spring27/projects/#late-policies).
 
 # Background
 
@@ -86,11 +93,11 @@ You should think about <span style="color:Crimson;">**synchronization**</span> t
 
 # Requirement
 
-## Task 0: Design Document
+## Task 0: Prepare for the Oral Check
 
-* Download the [project 4 design document template](./filesys.tmpl.txt). Read through it to motivate your design and fill it in after you finish the project.
-* We recommend that you read the design document template before you start working on the project.
-* See section [Project Documentation](../reference/documentation.md), for a sample design document that goes along with a fictitious project.
+* Download the [design questions](./filesys.tmpl.txt). You do not submit written answers. Instead, the TA asks you these questions in your individual oral check.
+* Read the questions before you start working on the lab. They point out the design decisions you need to make.
+* See section [Project Documentation](../reference/documentation.md) for sample answers for a fictitious project.
 
 ## Task 1: Indexed and Extensible Files
 
@@ -100,7 +107,7 @@ The basic file system allocates files as a single extent, making it vulnerable t
 
 **Eliminate this problem by modifying the on-disk inode structure.** In practice, this probably means <span style="color:red;">**using an index structure with direct, indirect, and doubly indirect blocks**</span>.
 
-* You are welcome to choose a different scheme as long as you explain the rationale for it in your design documentation, and as long as it does not suffer from external fragmentation (as does the extent-based file system we provide).
+* You are welcome to choose a different scheme as long as you can explain the rationale for it in your oral check, and as long as it does not suffer from external fragmentation (as does the extent-based file system we provide).
 
 <div class="notice--success" markdown="1">
 

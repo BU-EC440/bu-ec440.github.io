@@ -11,7 +11,7 @@ layout: single
 We will collect your solution automatically through GitHub by taking a snapshot by the deadline. Thus, be sure to commit your changes and do a git push to GitHub, especially in the last few minutes! Your submission must reside in a branch called <span style="color:Crimson;">**lab2-handin**</span>. If you are developing in other branches, in the end, don't forget to merge changes from that branch to the <span style="color:Crimson;">**lab2-handin**</span> branch.
 Double check that your submission resides in the correct branch <span style="color:Crimson;">**lab2-handin**</span> (note the middle part is a dash -, not underscore) by the deadline. Using a different branch name will result in failure to collect and grade your submission in time.
 
-If you decide to use the late hour tokens, fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSdjrS-cIlkyTryoKthM-_w3j6kB0W9ZybTK9iL-7AbL56FfAg/viewform?usp=header) before the deadline, so that we won't be collecting and grading your solution immediately. When you finish (within the token limit), fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLScUj2ZREcwOGb5Wybd9k0cb0Cn3iGAK_c3lQfDv8XPEX1Jb6g/viewform?usp=header) again to indicate you are done. Don't forget to fill out the form for the second time to avoid leaking your late tokens.
+**Late submission.** You do not need to fill out any form to use late tokens. If you push to <span style="color:Crimson;">**lab2-handin**</span> after the deadline, we grade the last version you pushed and deduct the late time from your team's late tokens automatically, counted in hours and rounded up (for example, 2 hours 10 minutes late uses 3 hours). <span style="color:Crimson;">**Do not push to the hand-in branch after you are done**</span>, or the new push counts as late. See the [late policy](/ec440/spring27/projects/#late-policies).
 
 # Project 2 Requirement 
 
@@ -27,11 +27,11 @@ We suggest first implementing the following, which can happen in parallel:
 * After the above are implemented, user processes should work minimally. At the very least, they can write to the console and exit correctly. **You can then refine your implementation so that some of the tests start to pass**.
 
 
-## Task 0: Design Document
+## Task 0: Prepare for the Oral Check
 
-* Download the [project 2 design document template](./userprog.tmpl.txt). Read through it to motivate your design and fill it in after you finish the project.
-* We recommend that you read the design document template before you start working on the project.
-* See section [Project Documentation](../reference/documentation.md), for a sample design document that goes along with a fictitious project.
+* Download the [design questions](./userprog.tmpl.txt). You do not submit written answers. Instead, the TA asks you these questions in your individual oral check.
+* Read the questions before you start working on the lab. They point out the design decisions you need to make.
+* See section [Project Documentation](../reference/documentation.md) for sample answers for a fictitious project.
 
 ## Task 1: Process Termination Messages
 

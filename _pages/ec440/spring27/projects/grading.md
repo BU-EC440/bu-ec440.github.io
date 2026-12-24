@@ -8,7 +8,9 @@ layout: single
 
 # Grading 
 
-## Testing results (70%)
+## Testing results (60%)
+
+Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and an individual oral check (40%). Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code. The public tests are given to you; after the deadline we also run hidden tests that check the same features in different ways.
 
 In section [Testing](./test.md), you use <span style="color:Crimson">`make check`</span> to run our test suite on your Pintos implementation, but it only tells you each test case passes or fails. During your development, this is definitely ok, because your goal is to pass tests as many as possible.
 
@@ -37,7 +39,7 @@ src/tests/threads/Grading :
 
 <span style="color:Crimson">`make grad`</span> will compile and run all the test cases included in TEST_SUBDIRS and collect the passed scores for testing set alarm, priority and mlfqs . Then it will calculate the final grade based on the percentage defined in the grading file.
 
-**We require you to write down your <span style="color:Crimson">`make grade`</span> score in your design document** and we will contact you if your expected score has a huge difference from our testing result for you.
+**We require you to write down your <span style="color:Crimson">`make grade`</span> score in the README you submit** and we will contact you if your expected score has a huge difference from our testing result for you.
 
 >**Notes for Windows**
 >
@@ -45,9 +47,11 @@ src/tests/threads/Grading :
 >
 >In order to solve this problem, you can download the tool dos2unix [he](https://waterlan.home.xs4all.nl/dos2unix.html#UNIX2DOS), and follow the instructions in this [blog](http://t.csdn.cn/d3Ll2) to get you out of the trouble.
 
-## Design Doc & Coding style results (30%)
+## Oral check (40%)
 
-We provide a design document template for each project. For each significant part of a project, the template asks questions in four areas:
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), every student has an individual oral check with a TA. The TA asks you about your team's design and picks parts of your team's code for you to explain, not just the part you wrote. **If you cannot explain your team's code, you fail the oral check and get 0 for the whole lab, tests included.**
+
+We publish the design questions for each lab when it is released, so you can prepare. For each significant part of a lab, the questions cover four areas:
 
 ### Data Structures
  The instructions for this section are always the same:
@@ -55,7 +59,7 @@ We provide a design document template for each project. For each significant par
 
 > Copy here the declaration of each new or changed <span style="color:Crimson">`struct`</span> or <span style="color:Crimson">`struct member`</span>, global or static variable, <span style="color:Crimson">`typedef`</span>, or enumeration. Identify the purpose of each in 25 words or less.
 
-The first part is mechanical. Just copy new or modified declarations into the design document, to highlight for us the actual changes to data structures. Each declaration should include the comment that should accompany it in the source code (see below).
+The first part is mechanical. Be ready to show the TA your new or modified declarations, to highlight the actual changes to data structures. Each declaration should include the comment that should accompany it in the source code (see below).
 
 We also ask for a very brief description of the purpose of each new or changed data structure. **The limit of 25 words or less is a guideline intended to save your time and avoid duplication with later areas**.
 
@@ -76,7 +80,7 @@ An operating system kernel is a complex, multithreaded program, in which synchro
 
 Whereas the other sections primarily ask "what" and "how," the rationale section concentrates on "why." This is where we ask you to justify some design decisions, by explaining why the choices you made are better than alternatives. You may be able to state these in terms of time and space complexity, which can be made as rough or informal arguments (formal language or proofs are unnecessary). 
 
-An incomplete, evasive, or non-responsive design document or one that strays from the template without good reason may be penalized. Incorrect capitalization, punctuation, spelling, or grammar can also cost points. See section [D. Project Documentation](https://web.eecs.umich.edu/~ryanph/jhu/cs318/fall22/project/pintos_9.html#SEC142), for a sample design document for a fictitious project.
+Incomplete, evasive, or non-responsive answers lose points. See section [D. Project Documentation](https://web.eecs.umich.edu/~ryanph/jhu/cs318/fall22/project/pintos_9.html#SEC142) for sample answers to these questions for a fictitious project.
 
 ## Code Style
 

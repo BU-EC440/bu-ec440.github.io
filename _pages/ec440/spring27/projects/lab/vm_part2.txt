@@ -1,6 +1,6 @@
           +----------------------------+
           | EC 440                     |
-          | PROJECT 3b: VIRTUAL MEMORY |
+          | LAB 3B: MMAP FILES         |
           | DESIGN DOCUMENT            |
           +----------------------------+
 

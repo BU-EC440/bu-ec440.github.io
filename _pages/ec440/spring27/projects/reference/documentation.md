@@ -10,7 +10,7 @@ layout: single
 # Project Documentation
 
 
-**This chapter presents a sample assignment and a filled-in design document for one possible implementation.** Its purpose is to give you an idea of what we expect to see in your own design documents.
+**This chapter presents a sample assignment and sample answers to its design questions for one possible implementation.** Labs 1–4 have no written design document: the TA asks you these questions in the oral check. Use this sample to see the level of detail we expect in your answers.
 
 ## Sample Assignment
 

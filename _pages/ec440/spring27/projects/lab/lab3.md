@@ -6,7 +6,11 @@ classes: ec440-page
 layout: single
 ---
 
-# Lab3a: Demand Paging
+# Lab 3: Virtual Memory
+
+Lab 3 has two parts with a single deadline: **Part A, demand paging** and **Part B, memory-mapped files**. Submit both parts together in the <span style="color:Crimson;">**lab3-handin**</span> branch. The links to both parts are [at the end of this page](#sections).
+
+## Part A: Demand Paging
 
 
 **By now you should have some familiarity with the inner workings of Pintos.**
@@ -20,14 +24,21 @@ layout: single
 
 **You will continue to handle Pintos disks and file systems** **the same way you did in the previous assignment** (see section [Using the File System](./lab2_background.md#2-using-the-file-system)).
 
-**Here are the sections in this chapter:**
-Here are the sections in this chapter:
+## Sections
+
+**Part A: Demand Paging**
 
 * [Background](./lab3_background.md)
 
-* [Project 3a Requirements](./lab3_requirement.md)
+* [Part A Requirements](./lab3_requirement.md)
 
-* [FAQ](./lab3_faq.md)
+* [Part A FAQ](./lab3_faq.md)
+
+**Part B: Memory-Mapped Files**
+
+* [Part B Requirements](./lab3b_requirement.md)
+
+* [Part B FAQ](./lab3b_faq.md)
 
 # Acknowledgment
 Part of this project's description and exercise is borrowed from the JHU CS318.

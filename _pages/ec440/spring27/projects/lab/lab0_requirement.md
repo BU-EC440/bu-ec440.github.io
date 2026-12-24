@@ -12,6 +12,8 @@ layout: single
 
 Before you turn in your project, you must copy the [project 0 design document template](./real_tmpl0.txt) into your source tree under the name pintos/src/p0/DESIGNDOC and fill it in.
 
+After the deadline, you will also have an individual oral check with a TA. The TA asks about your answers and your code. If you cannot explain them, you get 0 for Lab 0.
+
 ## 1. Booting Pintos
 
 Have Pintos development environment setup as described in [Project Setup](../setup.md). Afterwards, execute
@@ -123,5 +125,7 @@ You may need to use some functions provided in lib/kernel/console.c, lib/stdio.c
 <div class="notice--warning" markdown="1">
 **Instruction**
 
-To hand in your submission for this lab, first cd to the root of your pintos source code repository. Commit all the changes you have made for this lab (with `git add` and `git commit` command). Then archive the entire repository with `git archive --prefix=lab0/ --format=tar HEAD | gzip > lab0-handin.tar.gz`. Double check the archive file contains the content you want to submit and then submit lab0-handin.tar.gz through [gradescope](https://www.gradescope.com/courses/1115359) before the deadline.
+We collect your solution automatically through GitHub by taking a snapshot at the deadline. Commit all the changes you have made for this lab, including <span style="color:Crimson;">pintos/src/p0/DESIGNDOC</span>, and push them to your repository <span style="color:Crimson;">BU-EC440/s27-lab0-&lt;username&gt;</span> (see [Getting Started](/ec440/spring27/projects/#getting-started)). Your submission must reside in a branch called <span style="color:Crimson;">**lab0-handin**</span> (note the middle part is a dash -, not underscore). You can create this branch with <span style="color:Crimson;">**git checkout -b lab0-handin**</span>. Using a different branch name will result in failure to collect and grade your submission in time.
+
+**Late submission.** Late tokens cannot be used for Lab 0. If you push to <span style="color:Crimson;">**lab0-handin**</span> after the deadline, we grade your last push with the [late penalties](/ec440/spring27/projects/#late-policies): 1 day late, 10% deduction; 2 days late, 30%; 3 days late, 60%; after 4 days, no credit.
 </div>
