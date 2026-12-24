@@ -59,7 +59,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 
 Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by the Lab 1 release (02/03)**</span> so we can create your team repository (see [Getting Started](#getting-started)).
 
-You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**15% bonus**</span> on your Lab 1–4 scores. To work alone, sign up through the same team sign-up form by 02/03 and leave the partner fields blank. You then take the oral checks by yourself.
+You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**15% bonus**</span> on your Lab 1–4 scores. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself.
 
 
 
