@@ -67,17 +67,3 @@ init_page_dir[pd_no(ptov(0))] in hexadecimal format?
 >> B11.2 what is the return value in hexadecimal format?
 
 >> B11.3 what is the value of expression init_page_dir[pd_no(ptov(0))] in hexadecimal format?
-
-			     Kernel Monitor
-			     ==============
-
----- DATA STRUCTURES ----
-
->> C1: Copy here the declaration of each new or changed `struct' or
->> `struct' member, global or static variable, `typedef', or
->> enumeration.  Identify the purpose of each in 25 words or less.
-
----- ALGORITHMS ----
->> C2: Explain how you read and write to the console for the kernel monitor.
-
->> C3: Any additional enhancement you implement?

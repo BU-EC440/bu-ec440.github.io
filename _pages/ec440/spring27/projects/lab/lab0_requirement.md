@@ -12,7 +12,7 @@ layout: single
 
 Before you turn in your project, you must copy the [project 0 design document template](./real_tmpl0.txt) into your source tree under the name pintos/src/p0/DESIGNDOC and fill it in.
 
-After the deadline, you will also have an individual oral check with a TA. The TA asks about your answers and your code. If your oral score is below 50 (out of 100), you get 0 for Lab 0. You may retake it once, within a week; a passed retake counts as 50.
+After the deadline, you will also have an individual oral check with a TA. The TA asks about your kernel monitor code: its data structures and how it reads and writes the console. If your oral score is below 50 (out of 100), you get 0 for Lab 0. You may retake it once, within a week; a passed retake counts as 50.
 
 ## 1. Booting Pintos
 
@@ -83,7 +83,7 @@ Trace the Pintos kernel and answer the following questions in your design docume
 * When palloc_get_page() is called for the first time,
     * what does the call stack look like?
     * what is the return value in hexadecimal format?
-    * what is the value of expression init_page_dir[pd_no(ptov(0))] in hexadecimal * format?
+    * what is the value of expression init_page_dir[pd_no(ptov(0))] in hexadecimal format?
 * When palloc_get_page() is called for the third time,
     * what does the call stack look like?
     * what is the return value in hexadecimal format?
