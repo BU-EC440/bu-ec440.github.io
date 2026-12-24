@@ -8,6 +8,8 @@ layout: single
 
 # Lab 3: Virtual Memory
 
+<span style="color:red">Due: Wednesday 04/21 11:59 PM EDT (night)</span>
+
 Lab 3 has two parts with a single deadline: **Part A, demand paging** and **Part B, memory-mapped files**. Submit both parts together in the <span style="color:Crimson;">**lab3-handin**</span> branch. The links to both parts are [at the end of this page](#sections).
 
 ## Part A: Demand Paging

@@ -8,6 +8,8 @@ layout: single
 
 # Project 4: File Systems
 
+<span style="color:red">Due: Friday 05/07 11:59 PM EDT (night)</span>
+
 Note: Lab 4 is required for all students.
 
 In the previous two assignments, you made extensive use of a file system without actually worrying about how it was implemented underneath. For this last assignment, you will improve the implementation of the file system. You will be working primarily in the filesys directory.
