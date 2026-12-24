@@ -65,9 +65,8 @@ We suggest the following initial order of implementation:
 
 ## Task 0: Prepare for the Oral Check
 
-* Download the [Part A design questions](./vm_part1.tmpl.txt). You do not submit written answers. Instead, the TA asks you these questions in your individual oral check.
-* Read the questions before you start working on the lab. They point out the design decisions you need to make.
-* See section [Project Documentation](../reference/documentation.md) for sample answers for a fictitious project.
+* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together, and each of you must answer at least 40% of the questions. We do not publish the questions in advance.
+* See section [Project Documentation](../reference/documentation.md) for the kind of design questions we ask, with sample answers for a fictitious project.
 
 ## Task 1: Paging
 

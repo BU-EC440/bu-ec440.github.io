@@ -10,7 +10,7 @@ layout: single
 
 ## Testing results (60%)
 
-Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and an individual oral check (40%). Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code. The public tests are given to you; after the deadline we also run hidden tests that check the same features in different ways.
+Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and a team oral check (40%). Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code. The public tests are given to you; after the deadline we also run hidden tests that check the same features in different ways.
 
 In section [Testing](./test.md), you use <span style="color:Crimson">`make check`</span> to run our test suite on your Pintos implementation, but it only tells you each test case passes or fails. During your development, this is definitely ok, because your goal is to pass tests as many as possible.
 
@@ -49,19 +49,13 @@ src/tests/threads/Grading :
 
 ## Oral check (40%)
 
-Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), every student has an individual oral check with a TA. The TA asks you about your team's design and picks parts of your team's code for you to explain, not just the part you wrote. **If you cannot explain your team's code, you fail the oral check and get 0 for the whole lab, tests included.**
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA. Lab 0's oral check is individual. In Labs 1–4, both teammates take the oral check together. The TA asks about your team's design and picks parts of your team's code for each of you to explain, not just the part you wrote. **Each student must answer at least 40% of the questions.** **If you cannot explain your team's code, you fail the oral check and get 0 for the whole lab, tests included.**
 
-We publish the design questions for each lab when it is released, so you can prepare. For each significant part of a lab, the questions cover four areas:
+We do not publish the questions in advance. For each significant part of a lab, the questions cover four areas:
 
 ### Data Structures
- The instructions for this section are always the same:
 
-
-> Copy here the declaration of each new or changed <span style="color:Crimson">`struct`</span> or <span style="color:Crimson">`struct member`</span>, global or static variable, <span style="color:Crimson">`typedef`</span>, or enumeration. Identify the purpose of each in 25 words or less.
-
-The first part is mechanical. Be ready to show the TA your new or modified declarations, to highlight the actual changes to data structures. Each declaration should include the comment that should accompany it in the source code (see below).
-
-We also ask for a very brief description of the purpose of each new or changed data structure. **The limit of 25 words or less is a guideline intended to save your time and avoid duplication with later areas**.
+Be ready to show the TA each new or changed <span style="color:Crimson">`struct`</span> or <span style="color:Crimson">`struct member`</span>, global or static variable, <span style="color:Crimson">`typedef`</span>, or enumeration, and to explain the purpose of each briefly. Each declaration should include the comment that should accompany it in the source code (see below).
 
 
 ### Algorithms

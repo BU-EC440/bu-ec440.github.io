@@ -10,7 +10,7 @@ layout: single
 # Project Documentation
 
 
-**This chapter presents a sample assignment and sample answers to its design questions for one possible implementation.** Labs 1–4 have no written design document: the TA asks you these questions in the oral check. Use this sample to see the level of detail we expect in your answers.
+**This chapter presents a sample assignment and sample answers to its design questions for one possible implementation.** Labs 1–4 have no written design document: in the oral check, the TA asks you questions like these. Use this sample to see the level of detail we expect in your answers.
 
 ## Sample Assignment
 
