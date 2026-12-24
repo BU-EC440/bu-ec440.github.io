@@ -26,24 +26,25 @@ Slides are posted here before each lecture. Dates follow the [BU Spring 2027 aca
 |  | 02/17 Wed | Deadlock |  | [Chapter 32](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) |  |
 | Week 6 | 02/22 Mon | Virtual Memory I |  | [Chapter 15](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-mechanism.pdf), [Chapter 16](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf), [Chapter 18](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) |  |
 |  | 02/24 Wed | Lab day |  |  |  |
-|  | 02/26 Fri | Lab 2 Overview (discussion section) | [slides](./slides/OS_Lab2_overview.pdf) |  | <span style="color:red">Lab 1 due</span>, Lab 2 released |
+|  | 02/26 Fri |  |  |  | <span style="color:red">Lab 1 due</span>, Lab 2 released |
 | Week 7 | 03/01 Mon | Virtual Memory II |  | [Chapter 19](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf), [Chapter 20](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf) |  |
 |  | 03/03 Wed | Page Replacement |  | [Chapter 21](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf), [Chapter 22](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf), [Chapter 23](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-vax.pdf) |  |
-|  | 03/06 – 03/14 | Spring Recess |  |  | Food, sleep, lots of it |
-| Week 8 | 03/15 Mon | Midterm Review |  |  |  |
+|  | 03/05 Fri | Lab 2 Overview (discussion section) | [slides](./slides/OS_Lab2_overview.pdf) |  |  |
+| Week 8 | 03/06 – 03/14 | Spring Recess |  |  | Food, sleep, lots of it |
+| Week 9 | 03/15 Mon | Midterm Review |  |  |  |
 |  | 03/17 Wed | <span style="color:red">**Midterm Exam**</span> (covers Course Introduction through Deadlock) |  |  |  |
-| Week 9 | 03/22 Mon | Dynamic Memory Allocation |  | [Chapter 14](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf), [Chapter 17](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf), [paper](./slides/wilson.pdf) | Lab 3 released |
+| Week 10 | 03/22 Mon | Dynamic Memory Allocation |  | [Chapter 14](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf), [Chapter 17](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf), [paper](./slides/wilson.pdf) | Lab 3 released |
 |  | 03/24 Wed | I/O and Disks |  | [Chapter 36](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf), [Chapter 37](https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf) |  |
 |  | 03/26 Fri | Lab 3 Overview (discussion section) |  |  | <span style="color:red">Lab 2 due</span> |
-| Week 10 | 03/29 Mon | File Systems |  | [Chapter 39](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) |  |
+| Week 11 | 03/29 Mon | File Systems |  | [Chapter 39](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) |  |
 |  | 03/31 Wed | Lab day |  |  |  |
-| Week 11 | 04/05 Mon | File Systems II |  | [Chapter 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) |  |
+| Week 12 | 04/05 Mon | File Systems II |  | [Chapter 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) |  |
 |  | 04/07 Wed | File Systems III (FFS) |  | [Chapter 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf) | Lab 4 released |
 |  | 04/09 Fri | Lab 4 Overview (discussion section) |  |  |  |
-| Week 12 | 04/12 Mon | Crash Consistency and LFS |  | [Chapter 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
+| Week 13 | 04/12 Mon | Crash Consistency and LFS |  | [Chapter 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
 |  | 04/14 Wed | System Reliability and Static Analysis |  |  |  |
-| Week 13 | 04/19 Mon | Patriots' Day, no class |  |  |  |
+| Week 14 | 04/19 Mon | Patriots' Day, no class |  |  |  |
 |  | 04/21 Wed | Distributed Systems (Monday schedule) |  | [Chapter 48](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf), [Chapter 49](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf) | <span style="color:red">Lab 3 due</span> |
-| Week 14 | 04/26 Mon | OS for ML Systems |  |  |  |
+| Week 15 | 04/26 Mon | OS for ML Systems |  |  |  |
 |  | 04/28 Wed | Final Review |  |  |  |
 | Finals | 05/03 – 05/07 | <span style="color:red">**Final Exam** (date and room TBD)</span> (covers Virtual Memory I through OS for ML Systems, plus project questions) |  |  | <span style="color:red">Lab 4 due 05/07</span> |
