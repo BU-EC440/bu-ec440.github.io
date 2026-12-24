@@ -155,3 +155,15 @@ search: false
   white-space: nowrap;
   font-weight: 600;
 }
+
+/* ---------- ec440 pages with a table of contents ---------------------- */
+/* The theme puts the TOC on the right only at 64em and wider; below that it
+   sits on top of the page. Keep it on the right down to tablet width. */
+@media (min-width: 40em) and (max-width: 63.99em) {
+  .ec440-page .page:has(.sidebar__right) { padding-inline-end: 190px; }
+  .ec440-page .sidebar__right.sticky {
+    position: sticky; top: 2em; float: inline-end; clear: both;
+    width: 180px; margin-inline-end: -190px; padding-inline-start: 1em; z-index: 10;
+  }
+  .ec440-page .sidebar__right.sticky .toc .toc__menu { overflow-y: auto; max-height: calc(100vh - 7em); }
+}
