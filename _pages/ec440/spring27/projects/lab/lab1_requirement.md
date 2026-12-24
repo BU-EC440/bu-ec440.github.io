@@ -33,7 +33,7 @@ Then you can tackle either Exercise 3.1 first or Exercise 2.2 first.
 
 ## Task 0: Prepare for the Oral Check
 
-* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together, and each of you must answer at least 40% of the questions. We do not publish the questions in advance.
+* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together, and each of you must answer at least 40% of the questions, or your oral score is 0. An oral score below 50 means 0 for the whole lab (see the [grading policy](../grading.md#oral-check-40)). We do not publish the questions in advance.
 * See section [Project Documentation](../reference/documentation.md) for the kind of design questions we ask, with sample answers for a fictitious project.
 
 ## Task 1: Alarm Clock

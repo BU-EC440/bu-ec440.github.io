@@ -12,7 +12,7 @@ layout: single
 
 Before you turn in your project, you must copy the [project 0 design document template](./real_tmpl0.txt) into your source tree under the name pintos/src/p0/DESIGNDOC and fill it in.
 
-After the deadline, you will also have an individual oral check with a TA. The TA asks about your answers and your code. If you cannot explain them, you get 0 for Lab 0.
+After the deadline, you will also have an individual oral check with a TA. The TA asks about your answers and your code. If your oral score is below 50 (out of 100), you get 0 for Lab 0. You may retake it once, within a week; a passed retake counts as 50.
 
 ## 1. Booting Pintos
 

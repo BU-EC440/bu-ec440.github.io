@@ -41,7 +41,7 @@ There are five labs in total. Lab0 is designed to prepare you for the later proj
 
 In each lab, we will provide the public test cases to support your local development. After the deadline, we also run hidden test cases. They test the same features as the public tests in different ways, so if your code really works, it passes them too.
 
-Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together, and <span style="color:Crimson;">**each student must answer at least 40% of the questions**</span>.
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together, and <span style="color:Crimson;">**each student must answer at least 40% of the questions**</span>; otherwise, that student's oral score is 0.
 
 ## Important Documentation
 
@@ -59,7 +59,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 
 Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by the Lab 1 release (02/03)**</span> so we can create your team repository (see [Getting Started](#getting-started)).
 
-You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**15% bonus**</span> on your Lab 1–4 scores. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself.
+You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**15% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself.
 
 
 
@@ -127,7 +127,7 @@ We will be using Git for version control in the class. If you are new to Git, th
 
 ## Grading
 
-Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and a team oral check (40%). <span style="color:Crimson;">**If you cannot explain your team's code in the oral check, you get 0 for the whole lab, tests included.**</span> Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code. If you fail it, you get 0 for Lab 0. The testing grades are fully automated, so please turn in working code or there is no credit. The [grading policy page](./projects/grading.md) lists detailed information about how grading is done.
+Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and a team oral check (40%). The oral check is scored out of 100. <span style="color:Crimson;">**If your oral score is below 50, you get 0 for the whole lab, tests included.**</span> You may retake a failed oral check once, within a week; a passed retake counts as 50. Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code, with the same rule: below 50 means 0 for Lab 0. The testing grades are fully automated, so please turn in working code or there is no credit. The [grading policy page](./projects/grading.md) lists detailed information about how grading is done.
 
 ## Submission 
 

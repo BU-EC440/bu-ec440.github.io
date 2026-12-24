@@ -49,7 +49,9 @@ src/tests/threads/Grading :
 
 ## Oral check (40%)
 
-Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA. Lab 0's oral check is individual. In Labs 1–4, both teammates take the oral check together. The TA asks about your team's design and picks parts of your team's code for each of you to explain, not just the part you wrote. **Each student must answer at least 40% of the questions.** **If you cannot explain your team's code, you fail the oral check and get 0 for the whole lab, tests included.**
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA. Lab 0's oral check is individual. In Labs 1–4, both teammates take the oral check together. The TA asks about your team's design and picks parts of your team's code for each of you to explain, not just the part you wrote. **Each student must answer at least 40% of the questions; otherwise, that student's oral score is 0.**
+
+The oral check is scored out of 100, and the TA records a score and a short note for each question. **If your oral score is below 50, you get 0 for the whole lab, tests included.** This rule applies to every lab, Lab 0 included. If you score below 50, you may retake the oral check once, within a week, with the instructor or another TA. A passed retake counts as 50.
 
 We do not publish the questions in advance. For each significant part of a lab, the questions cover four areas:
 
