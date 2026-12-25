@@ -65,7 +65,7 @@ We suggest the following initial order of implementation:
 
 ## Task 0: Prepare for the Oral Check
 
-* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together. The TA brings 10 questions, and each of you chooses 4 of them to answer, 25 points each. If you work alone, you answer 6. An oral score below 50 means 0 for the whole lab (see the [grading page](/ec440/spring27/projects/oral#labs-14)). We do not publish the questions in advance.
+* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together. The TA brings 4 questions, and each of you answers 2 of them, 50 points each. If you work alone, you answer all 4. An oral score below 50 means 0 for the whole lab (see the [grading page](/ec440/spring27/projects/oral#labs-14)). We do not publish the questions in advance.
 * See section [Project Documentation](../reference/documentation.md) for the kind of design questions we ask, with sample answers for a fictitious project.
 
 ## Task 1: Paging

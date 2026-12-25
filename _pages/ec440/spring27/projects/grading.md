@@ -51,13 +51,21 @@ Lab 0 is an individual lab.
 | --- | --- | --- |
 | Public tests | 40% | The tests given to you with the lab, run with <span style="color:Crimson">`make grade`</span>. See [Testing](#testing). |
 | Hidden tests | 20% | Run after the deadline. They test the same features as the public tests in different ways, so if your code really works, it passes them too. |
-| Oral check | 40% | Both teammates together; each answers 4 of 10 questions, 25 points each. Working alone, you answer 6. See [Oral Checks](/ec440/spring27/projects/oral#labs-14). |
+| Oral check | 40% | Both teammates together; 4 questions, each student answers 2, 50 points each. Working alone, you answer all 4. See [Oral Checks](/ec440/spring27/projects/oral#labs-14). |
 
-## Code style
+## Code quality
 
-Your design will also be judged by looking at your source code. We will typically look at the differences between the original Pintos source tree and your submission, based on the output of a command like <span style="color:Crimson">`diff -urpb pintos.orig pintos.submitted`</span>. We will try to match up your description of the design with the code submitted. Important discrepancies between the description and the actual code will be penalized, as will be any bugs we find by spot checks.
-The most important aspects of source code design are those that specifically relate to the operating system issues at stake in the project. For example, the organization of an inode is an important part of file system design, so in the file system project a poorly designed inode would lose points. Other issues are much less important. For example, multiple Pintos design problems call for a "priority queue," that is, a dynamic collection from which the minimum (or maximum) item can quickly be extracted. Fast priority queues can be implemented many ways, but we do not expect you to build a fancy data structure even if it might improve performance. Instead, you are welcome to use a linked list (and Pintos even provides one with convenient functions for sorting and finding minimums and maximums).
+Code quality has no separate weight, but it affects your grade in two ways.
 
-Pintos is written in a consistent style. Make your additions and modifications in existing Pintos source files blend in, not stick out. In new source files, adopt the existing Pintos style by preference, but make your code self-consistent at the very least. There should not be a patchwork of different styles that makes it obvious that three different people wrote the code. Use horizontal and vertical white space to make code readable. Add a brief comment on every structure, structure member, global or static variable, typedef, enumeration, and function definition. Update existing comments as you modify code. Don't comment out or use the preprocessor to ignore blocks of code (instead, remove it entirely). Use assertions to document key invariants. Decompose code into functions for clarity. Code that is difficult to understand because it violates these or other "common sense" software engineering practices will be penalized.
+**In the oral check.** You explain your own code in the [oral check](/ec440/spring27/projects/oral), so code that is hard to read, badly organized, or missing comments makes your answers harder and costs you points there.
 
-In the end, remember your audience. Code is written primarily to be read by humans. It has to be acceptable to the compiler too, but the compiler doesn't care about how it looks or how well it is written.
+**AI-generated code.** <span style="color:Crimson;">**If your code looks generated rather than written for Pintos, we deduct up to 20% of the lab, even if it passes the tests.**</span> Signs include code that ignores Pintos's style and its existing helpers (such as the list functions in `lib/kernel/list.h`), large amounts of repetitive code, code that nothing uses, and comments that do not match what the code does. The same applies to any code you cannot explain in the oral check.
+
+Follow the [coding standards](/ec440/spring27/projects/reference/standards):
+
+* Make your changes blend in with the existing Pintos code.
+* Add a brief comment on every structure, structure member, global or static variable, typedef, enumeration, and function you add, and update existing comments when you change the code.
+* Remove dead code instead of commenting it out.
+* Use assertions to document key invariants, and split code into functions for clarity.
+
+Design matters more than polish. The parts that relate to the OS problem, such as how you organize an inode, matter most. You do not need fancy data structures: a sorted Pintos `list` is fine for a priority queue.

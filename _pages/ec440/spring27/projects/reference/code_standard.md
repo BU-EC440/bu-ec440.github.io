@@ -26,7 +26,7 @@ We're only going to do a compile in the directory for the project being submitte
 
 Project code should be written so that all of the subproblems for the project function together, that is, without the need to rebuild with different macros defined, etc. If you do extra credit work that changes normal Pintos behavior so as to interfere with grading, then you must implement it so that it only acts that way when given a special command-line option of the form -name, where name is a name of your choice. You can add such an option by modifying <span style="color:Crimson">`parse_options()`</span> in `threads/init.c`.
 
-The introduction describes additional coding style requirements (see section [Code style](/ec440/spring27/projects/grading#code-style)).
+The introduction describes additional coding style requirements (see section [Code quality](/ec440/spring27/projects/grading#code-quality)).
 
 ## C99
 

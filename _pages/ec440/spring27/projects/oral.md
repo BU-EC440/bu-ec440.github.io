@@ -15,41 +15,40 @@ After each lab's deadline, you meet a TA or grader for an oral check on your own
 
 ## Scheduling
 
-Oral checks take place on three days in the week after each deadline. On each day, the TA and the graders hold sessions at different times. Sessions are walk-in. Come to any session with your whole team. Each oral check has a time limit: 30 minutes per team, or 15 minutes for Lab 0. <span style="color:Crimson;">**Questions you have not answered when time runs out get 0.**</span> If you use late tokens, you still take the oral check on one of these days, after you submit. Do not share the oral questions with other students.
+Oral checks take place on three days in the week after each deadline. On each day, the TA and the graders hold sessions at different times. Sessions are walk-in. Come to any session with your whole team. Each oral check has a time limit: 25 minutes per team, or 15 minutes for Lab 0. <span style="color:Crimson;">**Questions you have not answered when time runs out get 0.**</span> If you use late tokens, you still take the oral check on one of these days, after you submit. Do not share the oral questions with other students.
 
 ## How it works
 
 1. Come with your whole team and a laptop with your hand-in code checked out. For Lab 0, each of you brings your own.
-2. The examiner shows you the questions: two for Lab 0, ten for Labs 1–4. We do not publish them in advance.
+2. The examiner shows you the questions: two for Lab 0, four for Labs 1–4. We do not publish them in advance.
 3. You decide who answers which questions (see the rules for [Lab 0](#lab-0) and [Labs 1–4](#labs-14)).
 4. For each question, the student answering it opens the code, shows the data structures you added or changed, explains how the code works, and says why you designed it that way. Your partner may not help.
 
    You may look at your own code and your own notes. <span style="color:Crimson;">**You may not use AI tools or the internet.**</span>
 5. The examiner asks follow-up questions about your code, for example why a line is there or what would happen if it changed.
 6. The examiner records a score and a short note for each question.
+7. If you fail (see [Lab 0](#lab-0) and [Labs 1–4](#labs-14)), you may retake the oral check once, within a week, with the TA. If you pass the retake, you get back the rest of the lab's score (tests, or kernel monitor and DESIGNDOC for Lab 0), but your oral score stays at the score from your first attempt.
 
 Explain at a level between the assignment and the code: do not repeat the assignment, and do not read your code line by line. Incomplete or evasive answers lose points.
 
 ## Lab 0
 
-* You and your Lab 1–4 teammate meet a TA or grader together. The examiner asks two questions about your kernel monitors: their data structures, and how they read and write the console. Each of you answers one, about your own code, and you decide who answers which. If you work alone, you come alone and choose one of the two.
+* You and your Lab 1–4 teammate meet a TA or grader together. The examiner asks two questions about your kernel monitors, and you decide who answers which. If you work alone, you come alone and choose one of the two.
 * A correct answer earns the full 20%, and a partly correct answer earns partial credit.
 * <span style="color:Crimson;">**If you cannot answer it, you get 0 for Lab 0.**</span>
-* If you get 0 this way, you may retake the oral check once, within a week, with the TA. If you pass the retake, you get back your kernel monitor and DESIGNDOC scores, but your oral score stays 0.
 
 ## Labs 1–4
 
 There is no written design document for Labs 1–4; the oral check replaces it. Both teammates take it together; a student working alone takes it alone.
 
-* The examiner brings 10 questions about your team's design and code, worth 25 points each.
-* <span style="color:Crimson;">**Each student chooses 4 different questions to answer**</span>, so a team of two answers 8 of the 10. You decide together who answers which. <span style="color:Crimson;">**A student working alone chooses 6.**</span>
-* Each student's oral score is out of 100. In a team, it is the points from your own 4 answers. Working alone, it is the points from your 6 answers (out of 150), scaled to 100.
+* The examiner brings 4 questions about your team's design and code. Each oral day uses a different set of questions.
+* <span style="color:Crimson;">**Each student answers 2 of the 4 questions**</span>, worth 50 points each. You decide together who answers which. <span style="color:Crimson;">**A student working alone answers all 4**</span>, worth 25 points each.
+* Each student's oral score is out of 100: the points from their own answers.
 * <span style="color:Crimson;">**If your oral score is below 50, you get 0 for the whole lab, tests included.**</span>
-* If you score below 50, you may retake the oral check once, within a week, with the TA. A passed retake counts as 50.
 
 ## What we ask
 
-Lab 0 has two questions. In Labs 1–4, the 10 questions cover the main parts of each lab.
+Lab 0 has two questions. In Labs 1–4, the four questions cover the main parts of each lab.
 
 ### Lab 0: Getting Real
 

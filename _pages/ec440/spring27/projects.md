@@ -41,7 +41,7 @@ There are five labs in total. Lab0 is designed to prepare you for the later proj
 
 In each lab, we will provide the public test cases to support your local development. After the deadline, we also run hidden test cases. They test the same features as the public tests in different ways, so if your code really works, it passes them too.
 
-Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together: the TA brings 10 questions, and <span style="color:Crimson;">**each student chooses 4 of them to answer**</span>, 25 points each. A student working alone answers 6.
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together: the TA brings 4 questions, and <span style="color:Crimson;">**each student answers 2 of them**</span>, 50 points each. A student working alone answers all 4.
 
 ## Important Documentation
 
@@ -60,7 +60,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 
 Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by the Lab 1 release (02/03)**</span> so we can create your team repository (see [Getting Started](#getting-started)).
 
-You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**20% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself, and in Labs 1–4 you answer 6 oral questions instead of 4.
+You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**20% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself, and in Labs 1–4 you answer all 4 oral questions instead of 2.
 
 
 
@@ -150,6 +150,7 @@ The basic policies for the project assignments are as follows.
 * Never share code or text on the project. That also means do not make your solutions public on the Internet.
 * Never use other group's code or text in your solutions. This includes code/text from prior years or other institutions.
 * You may read but not copy Linux or BSD source code. You must cite any document or code that inspired your code. As long as you cite what you used, it's not cheating. In the worst case, we deduct points if it undermines the assignment.
+* You may use AI tools to understand concepts and to help you debug, but the code you submit must be written by your team, and you must be able to explain every line of it. <span style="color:Crimson;">**Code that looks AI-generated costs up to 20% of the lab**</span> (see [Code quality](/ec440/spring27/projects/grading#code-quality)), and code you cannot explain hurts your oral check.
 
 On the other hand, we encourage collaboration in the following form:
 
