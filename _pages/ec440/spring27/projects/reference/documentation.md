@@ -7,10 +7,9 @@ layout: single
 ---
 
 
-# Project Documentation
+# Sample Design Answers
 
-
-**This chapter presents a sample assignment and sample answers to its design questions for one possible implementation.** Labs 1–4 have no written design document: in the oral check, the TA asks you questions like these. Use this sample to see the level of detail we expect in your answers.
+**In the oral check, you answer design questions out loud, with your code open.** There is no written design document to hand in. This page shows a sample assignment and written answers to design questions about it, for one possible implementation. Use it to see the level of detail we expect: explain how your code works and why you designed it that way, without repeating the assignment or reading your code line by line. See [Oral Checks](/ec440/spring27/projects/oral) for how the oral check works.
 
 ## Sample Assignment
 
@@ -25,7 +24,7 @@ layout: single
   * **Joining a given thread is idempotent.** That is, joining a thread multiple times is equivalent to joining it once, because it has already exited at the time of the later joins. Thus, joins on a given thread after the first should return immediately.
   * **You must handle all the ways a join can occur:** _**nested joins**_ (A joins B, then B joins C), _**multiple joins**_ (A joins B, then A joins C), and so on.
 
-## Sample Design Document
+## Sample Answers
 
 ```
                          +-----------------+

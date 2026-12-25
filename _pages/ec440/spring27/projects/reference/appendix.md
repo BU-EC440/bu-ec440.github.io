@@ -14,7 +14,7 @@ Here is a reference for all the useful materials. The reference guide does not c
 |----------------| 
 | [C Standard](./code_standard.md) |
 | [4.4BSD Scheduler](./4.4bsd-scheduler.md) |
-| [Project Documentation](./documentation.md)|  
+| [Sample Design Answers](./documentation.md)|  
 | [Development Tools](./developement_tool.md) |
 | [A.1 Loading](./load.md) | 
 | [A.2 Threads](./thread.md) |
