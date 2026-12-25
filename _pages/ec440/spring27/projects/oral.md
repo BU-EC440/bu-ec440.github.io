@@ -15,7 +15,7 @@ After each lab's deadline, you meet a TA or grader for an oral check on your own
 
 ## Scheduling
 
-Oral checks take place on three days in the week after each deadline. On each day, the TA and the graders hold sessions at different times. Sessions are walk-in. Come to any session with your whole team. Each team's oral check takes about 30 minutes (about 15 minutes for Lab 0). If you use late tokens, you still take the oral check on one of these days, after you submit. Do not share the oral questions with other students.
+Oral checks take place on three days in the week after each deadline. On each day, the TA and the graders hold sessions at different times. Sessions are walk-in. Come to any session with your whole team. Each oral check has a time limit: 30 minutes per team, or 15 minutes for Lab 0. <span style="color:Crimson;">**Questions you have not answered when time runs out get 0.**</span> If you use late tokens, you still take the oral check on one of these days, after you submit. Do not share the oral questions with other students.
 
 ## How it works
 
