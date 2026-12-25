@@ -105,7 +105,7 @@ At last, you will get to make a small enhancement to Pintos and write some code!
 
 You task is to add a tiny kernel shell to Pintos so that when no command line argument is passed, it will run this shell interactively. Note that this is a kernel-level shell. In later projects, you will be enhancing the user program and file system parts of Pintos, at which point you will get to run the regular shell.
 
-You only need to make this monitor very simple. It starts with a prompt `BUOS>` and waits for user input. As the user types in a printable character, display the character. When a newline is entered, it parses the input and checks if it is `whoami`. If it is `whoami`, print your name. Afterwards, the monitor will print the command prompt `BUOS>` again in the next line and repeat. If the user input is exit, the monitor will quit to allow the kernel to finish. For the other input, print invalid command. Handling special input such as backspace is not required. If you implement such an enhancement, mention this in your design document (C.3).
+You only need to make this monitor very simple. It starts with a prompt `BUOS>` and waits for user input. As the user types in a printable character, display the character. When a newline is entered, it parses the input and checks if it is `whoami`. If it is `whoami`, print your name. Afterwards, the monitor will print the command prompt `BUOS>` again in the next line and repeat. If the user input is exit, the monitor will quit to allow the kernel to finish. For the other input, print invalid command. Handling special input such as backspace is not required. If you implement such an enhancement, tell the TA in your oral check.
 
 <div class="notice--info" markdown="1">
 **Exercise 0.3**
