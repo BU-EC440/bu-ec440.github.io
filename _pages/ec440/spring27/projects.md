@@ -31,11 +31,11 @@ There are five labs in total. Lab0 is designed to prepare you for the later proj
 
 | Project  | Release | Due | Content | Weight (of final grade) |
 |----------------| ----------------| ----------------|
-| [Lab 0: Getting Real](./projects/lab/lab0.md) | 01/20 | 02/05 11:59 PM EST | Bootstrap Pintos | 4% |
-| [Lab 1: Threads](./projects/lab/lab1.md) | 02/03 | 02/26 11:59 PM EST | Kernel Threads Scheduling | 10% |
-| [Lab 2: User Programs](./projects/lab/lab2.md) | 02/26 | 03/26 11:59 PM EDT |  User programs, System calls | 13% |
-| [Lab 3: Virtual Memory](./projects/lab/lab3.md)  | 03/22 | 04/21 11:59 PM EDT |  Demand Paging ([Part A](./projects/lab/lab3.md)), MMap Files ([Part B](./projects/lab/lab3b.md)) | 14% |
-| [Lab 4: File Systems](./projects/lab/lab4.md) | 04/07 |  05/07 11:59 PM EDT  | File System | 14% |
+| [Lab 0: Getting Real](./projects/lab/lab0.md) | 01/20 | 02/01 11:59 PM EST | Bootstrap Pintos | 4% |
+| [Lab 1: Threads](./projects/lab/lab1.md) | 02/01 | 02/17 11:59 PM EST | Kernel Threads Scheduling | 10% |
+| [Lab 2: User Programs](./projects/lab/lab2.md) | 02/17 | 03/15 11:59 PM EDT |  User programs, System calls | 13% |
+| [Lab 3: Virtual Memory](./projects/lab/lab3.md)  | 03/05 | 04/05 11:59 PM EDT |  Demand Paging ([Part A](./projects/lab/lab3.md)), MMap Files ([Part B](./projects/lab/lab3b.md)) | 14% |
+| [Lab 4: File Systems](./projects/lab/lab4.md) | 04/05 | 04/28 11:59 PM EDT | File System | 14% |
 
 <span style="color:Crimson;">**All labs are required.**</span> Together they make up 55% of your final grade. Lab 3 has two parts, demand paging (Part A) and memory-mapped files (Part B), with a single deadline.
 

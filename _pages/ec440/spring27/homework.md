@@ -17,3 +17,4 @@ Homework problems are optional to help you prepare for exams. They are not to be
 | [Homework 3](./slides/OS_hw3.pdf) |
 | [Homework 4](./slides/OS_hw4.pdf) |
 | [Homework 5](./slides/OS_hw5.pdf) |
+{: .ec440-wide-table}

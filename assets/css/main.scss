@@ -278,3 +278,44 @@ search: false
   padding: 0 0 0 1em;
   background: transparent;
 }
+
+/* EC440 spring27: light-blue tables instead of the theme's gray */
+.ec440-page .page__content table {
+  border: 1px solid #c3dcf2;
+}
+.ec440-page .page__content thead {
+  background-color: #d4e8f9;
+  border-bottom: 2px solid #3d8bd4;
+}
+.ec440-page .page__content th {
+  color: #000;
+}
+.ec440-page .page__content td {
+  border-bottom: 1px solid #c3dcf2;
+}
+.ec440-page .page__content tbody tr:hover {
+  background-color: #f4f9fe;
+}
+
+/* EC440 spring27: full-width table with larger text (homework list) */
+.ec440-page .page__content table.ec440-wide-table {
+  display: table;
+  width: 100%;
+  font-size: 1em;
+}
+.ec440-page .page__content table.ec440-wide-table th,
+.ec440-page .page__content table.ec440-wide-table td {
+  padding: 0.7em 1em;
+  text-align: center;
+}
+
+/* EC440 spring27 schedule: narrower title column, more room for readings */
+.ec440-page .page__content table.ec440-schedule {
+  display: table;
+  width: 100%;
+}
+.ec440-schedule th:nth-child(1) { width: 9%; }
+.ec440-schedule th:nth-child(2) { width: 12%; }
+.ec440-schedule th:nth-child(3) { width: 24%; }
+.ec440-schedule th:nth-child(4) { width: 36%; }
+.ec440-schedule th:nth-child(5) { width: 19%; }

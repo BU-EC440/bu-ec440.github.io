@@ -8,7 +8,7 @@ layout: single
 
 # Lab 2 User Programs 
 
-<span style="color:red">Due: Friday 03/26 11:59 PM EDT (night)</span>
+<span style="color:red">Due: Monday 03/15 11:59 PM EDT (night)</span>
 
 Now that you've worked with Pintos and are becoming familiar with its infrastructure and thread package, it's time to start working on the parts of the system that allow running user programs. The base code already supports loading and running user programs, but no I/O or interactivity is possible. In this project, you will enable programs to interact with the OS via system calls.
 

@@ -11,7 +11,7 @@ toc_label: "Lab 4: File Systems"
 
 # Project 4: File Systems
 
-<span style="color:red">Due: Friday 05/07 11:59 PM EDT (night)</span>
+<span style="color:red">Due: Wednesday 04/28 11:59 PM EDT (night)</span>
 
 Note: Lab 4 is required for all students.
 

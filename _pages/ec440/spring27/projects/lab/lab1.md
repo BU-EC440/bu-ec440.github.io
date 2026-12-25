@@ -8,7 +8,7 @@ layout: single
 
 # Project 1: Thread
 
-<span style="color:red">Due: Friday 02/26 11:59 PM EST (night)</span>
+<span style="color:red">Due: Wednesday 02/17 11:59 PM EST (night)</span>
 
 In this assignment, we give you a minimally functional thread system. Your job is to extend the functionality of this system to gain a better understanding of synchronization problems.
 
