@@ -304,6 +304,6 @@ In the 80x86 architecture, **the `int` instruction** is the most commonly used m
 
 The 80x86 convention for function return values is to place them in the **`EAX` register.** System calls that return a value can do so by modifying the _eax_ member of **`struct intr_frame`**.
 
-You should try to avoid writing large amounts of repetitive code for implementing system calls (**this will cause a deduction on your code quality score**, see section [Code Style](../grading.md#coding-style).
+You should try to avoid writing large amounts of repetitive code for implementing system calls (**this will cause a deduction on your code quality score**, see section [Code style](/ec440/spring27/projects/grading#code-style).
 
 * **Each system call argument, whether an integer or a pointer, takes up 4 bytes on the stack.** You should be able to take advantage of this to avoid writing much near-identical code for retrieving each system call's arguments from the stack.

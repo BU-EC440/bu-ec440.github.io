@@ -12,7 +12,7 @@ layout: single
 
 Before you turn in your project, you must copy the [project 0 design document template](./real_tmpl0.txt) into your source tree under the name pintos/src/p0/DESIGNDOC and fill it in.
 
-After the deadline, you will also have an individual oral check with a TA. The TA asks about your kernel monitor code: its data structures and how it reads and writes the console. If your oral score is below 50 (out of 100), you get 0 for Lab 0. You may retake it once, within a week; a passed retake counts as 50.
+After the deadline, you will also have an individual oral check with a TA. You choose one of two questions about your kernel monitor: its data structures, or how it reads and writes the console. A correct answer earns the full oral credit (20% of Lab 0), and a partly correct answer earns partial credit. If you cannot answer it, you get 0 for Lab 0. You may retake it once, within a week; a passed retake counts as half credit. Lab 0 is graded on your kernel monitor (40%), your DESIGNDOC (40%), and the oral check (20%).
 
 ## 1. Booting Pintos
 

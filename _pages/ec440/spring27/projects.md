@@ -52,7 +52,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 | [Setup](./projects/setup.md) | 
 | [Build and Run](./projects/build.md) | 
 | [Debug and Test](./projects/test.md) | 
-| [Grading](./projects/grading.md) |  
+| [Grading](/ec440/spring27/projects/grading) |  
 | [Appendix](./projects/reference/appendix.md)|
 
 ## Groups
@@ -127,7 +127,7 @@ We will be using Git for version control in the class. If you are new to Git, th
 
 ## Grading
 
-Each of Labs 1–4 is graded on public tests (40%), hidden tests (20%), and a team oral check (40%). The oral check is scored out of 100. <span style="color:Crimson;">**If your oral score is below 50, you get 0 for the whole lab, tests included.**</span> You may retake a failed oral check once, within a week; a passed retake counts as 50. Lab 0 is graded on its tests (50%) and the answers in your design document (DESIGNDOC, 50%), and it also has an individual oral check on your own code, with the same rule: below 50 means 0 for Lab 0. The testing grades are fully automated, so please turn in working code or there is no credit. The [grading policy page](./projects/grading.md) lists detailed information about how grading is done.
+Labs 1–4 are graded on public tests (40%), hidden tests (20%), and a team oral check (40%). Lab 0 is graded on your kernel monitor (40%), your DESIGNDOC (40%), and an individual oral check (20%). <span style="color:Crimson;">**If you fail the oral check, you get 0 for the whole lab, tests included.**</span> The testing grades are fully automated, so please turn in working code or there is no credit. The [grading page](/ec440/spring27/projects/grading) has the details.
 
 ## Submission 
 

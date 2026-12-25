@@ -94,7 +94,7 @@ Under each lab's test directory, the files can be classified as follows:
     40.0%	tests/threads/Rubric.mlfqs
     ```
 
-See more in section [Grading](./grading.md).
+See more in section [Grading](/ec440/spring27/projects/grading#tests).
 
 ## 3. Debugging Tools
 
