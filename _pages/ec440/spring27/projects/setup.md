@@ -42,11 +42,21 @@ Now you own a tiny Ubuntu OS inside your host computer, and you can shut it down
 
 ### Option B (recommended for macOS and Windows): Virtual Machine
 
-If Docker does not work for you, you can use a virtual machine for development. We provides a [UTM](https://mac.getutm.app/) running Ubuntu 18.04 with the necessary toolchain installed. You can download the image [here](https://bushare-my.sharepoint.com/:u:/g/personal/yigongh_bu_edu/EZX92xAMrqFHkl3Jh-CVswUBQQ1qfGbXlqcWqPoIEfHBuA). The image is large (5 GB), so the download may take some time. The initial login password is `buec440`.
+If Docker does not work for you, set up an Ubuntu virtual machine and build the tools inside it. We do not provide a VM image; follow these steps.
+
+1. Install a virtual machine app: [UTM](https://mac.getutm.app/) on macOS, or [VirtualBox](https://www.virtualbox.org/) on Windows. Both are free.
+2. Download Ubuntu 24.04 Desktop:
+   * Apple Silicon Mac (M1 and later): the ARM64 image (`ubuntu-24.04.x-desktop-arm64.iso`) from [cdimage.ubuntu.com](https://cdimage.ubuntu.com/releases/24.04/release/).
+   * Intel Mac or Windows: the regular image from [ubuntu.com](https://ubuntu.com/download/desktop).
+3. Create the virtual machine with the Ubuntu image. In UTM, choose **Virtualize** (not Emulate), then **Linux**. Give it at least 4 GB of memory, 2 CPU cores, and 30 GB of disk.
+4. Install Ubuntu, open a terminal in it, and clone your Pintos repo.
+5. Build the toolchain, the emulators, and the Pintos utilities by following [Section 2.2](#22-build-toolchain-from-source), [Section 3](#3-emulator), and [Section 4](#4-pintos-utility-tools). The build takes about 30 to 60 minutes.
+
+We tested these steps on Ubuntu 22.04 and 24.04, on both x86 and ARM64.
 
 ### Option C: Build Your Own Machine
 
-* If you computer runs Linux, it is the perfect development environment for Pintos. In terms of suitable Linux distributions, Ubuntu 18.04 is what we use. But you may also try other distributions like Ubuntu 24.04 or Fedora.
+* If you computer runs Linux, it is the perfect development environment for Pintos. In terms of suitable Linux distributions, we tested Ubuntu 22.04 and 24.04. Other distributions like Fedora may also work.
 * If your computer runs macOS, it should work too. Follow step 2 below to build the toolchain, enabling native compilation of Pintos on macOS. However, the virtual machine option is recommended as native compilation may encounter issues. Feel free to choose the option that best suits your needs.
 * If you are using a Windows machine, however, we recommend you to install a Linux virtual machine.
 
@@ -75,7 +85,7 @@ When you are building the toolchain from source, to distinguish the new toolchai
 * For Ubuntu, you can install these packages with
 
 ```
-$ sudo apt-get install build-essential automake git libncurses5-dev texinfo
+$ sudo apt-get install build-essential automake git libncurses5-dev texinfo wget
 ```
 
 * For macOS, first you should have the command-line tools in Xcode installed:
@@ -112,6 +122,9 @@ export PATH=$SWD/x86_64/bin:$PATH
 Don’t forget to replace the <span style="color:Crimson">`$SWD`</span> above with the real path, e.g., <span style="color:Crimson">`export PATH=/home/BUOS/toolchain/x86_64/bin:$PATH`</span>.
 
 > **Note:**
+> The script installs the tools into a directory named after your machine's architecture (`uname -m`). On an ARM64 machine, such as an Ubuntu VM on an Apple Silicon Mac, this is `$SWD/aarch64` instead of `$SWD/x86_64`, and on an Apple Silicon Mac itself it is `$SWD/arm64`. Use that directory here and in Sections 3 and 4.
+
+> **Note:**
 > If you are using macOS and the above compilation failed. It might be caused by changes in the latest gcc or libraries on macOS. You can post the errors in the discussion forum. We will investigate.
 
 ## 3. Emulator
@@ -120,7 +133,7 @@ Besides the cross-compiler toolchain, we also need an x86 emulator to run Pintos
 
 ### 3.1 QEMU
 * QEMU is modern and fast. To install it:
-    * For Ubuntu: sudo apt-get install qemu
+    * For Ubuntu: sudo apt-get install qemu-system-x86
     * For MacOS: brew install qemu
     * Other: build it from source
 
