@@ -21,7 +21,7 @@ Oral checks take place on three days in the week after each deadline. On each da
 
 1. Come with your whole team and a laptop with your hand-in code checked out. For Lab 0, each of you brings your own.
 2. The examiner shows you the questions: two for Lab 0, four for Labs 1–4. We do not publish them in advance.
-3. You decide who answers which questions (see the rules for [Lab 0](#lab-0) and [Labs 1–4](#labs-14)).
+3. You decide who answers which questions (see the rules for [Lab 0](#lab-0) and [Labs 1–4](#labs-14)). The time limit starts once you have decided, and the examiner tells you when 5 minutes are left.
 4. For each question, the student answering it opens the code, shows the data structures you added or changed, explains how the code works, and says why you designed it that way. Your partner may not help.
 
    You may look at your own code and your own notes. <span style="color:Crimson;">**You may not use AI tools or the internet.**</span>
