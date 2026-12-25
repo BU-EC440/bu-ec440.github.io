@@ -41,7 +41,7 @@ There are five labs in total. Lab0 is designed to prepare you for the later proj
 
 In each lab, we will provide the public test cases to support your local development. After the deadline, we also run hidden test cases. They test the same features as the public tests in different ways, so if your code really works, it passes them too.
 
-Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together, and <span style="color:Crimson;">**each student must answer at least 40% of the questions**</span>; otherwise, that student's oral score is 0.
+Labs 1–4 have no written design document. Instead, after each lab (Lab 0 included), you have an oral check with a TA on your design and code. In Labs 1–4, both teammates take the oral check together: the TA brings 10 questions, and <span style="color:Crimson;">**each student chooses 4 of them to answer**</span>, 25 points each. A student working alone answers 6.
 
 ## Important Documentation
 
@@ -53,13 +53,14 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 | [Build and Run](./projects/build.md) | 
 | [Debug and Test](./projects/test.md) | 
 | [Grading](/ec440/spring27/projects/grading) |  
+| [Oral Checks](/ec440/spring27/projects/oral) |
 | [Appendix](./projects/reference/appendix.md)|
 
 ## Groups
 
 Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by the Lab 1 release (02/03)**</span> so we can create your team repository (see [Getting Started](#getting-started)).
 
-You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**15% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself.
+You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**20% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself, and in Labs 1–4 you answer 6 oral questions instead of 4.
 
 
 
@@ -127,7 +128,7 @@ We will be using Git for version control in the class. If you are new to Git, th
 
 ## Grading
 
-Labs 1–4 are graded on public tests (40%), hidden tests (20%), and a team oral check (40%). Lab 0 is graded on your kernel monitor (40%), your DESIGNDOC (40%), and an individual oral check (20%). <span style="color:Crimson;">**If you fail the oral check, you get 0 for the whole lab, tests included.**</span> The testing grades are fully automated, so please turn in working code or there is no credit. The [grading page](/ec440/spring27/projects/grading) has the details.
+The [grading page](/ec440/spring27/projects/grading) explains how each lab is graded, including the oral checks.
 
 ## Submission 
 
@@ -135,7 +136,7 @@ All labs, Lab 0 included, are submitted through GitHub. We take a snapshot of yo
 
 ## Late Policies
 
-Each team has 6 days (144 hours) of late tokens in total, which you can spread across Labs 1–4. You can use them for anything, such as interviews or conferences, and we won't ask why. You do not need to fill out any form or tell us in advance: if you push to a lab's hand-in branch after the deadline, we grade your last push and deduct the late time from your team's tokens automatically. Late time is counted in hours and rounded up; for example, 2 hours 10 minutes late uses 3 hours. <span style="color:Crimson;">**Do not push to the hand-in branch after you are done, or the new push counts as late.**</span> We strongly recommend that you save your late tokens for the later labs (especially Lab 3 and Lab 4), which are much more challenging than the earlier ones.
+Each team has 5 days (120 hours) of late tokens in total, which you can spread across Labs 1–4. You can use them for anything, such as interviews or conferences, and we won't ask why. You do not need to fill out any form or tell us in advance: if you push to a lab's hand-in branch after the deadline, we grade your last push and deduct the late time from your team's tokens automatically. Late time is counted in hours and rounded up; for example, 2 hours 10 minutes late uses 3 hours. <span style="color:Crimson;">**Do not push to the hand-in branch after you are done, or the new push counts as late.**</span> We strongly recommend that you save your late tokens for the later labs (especially Lab 3 and Lab 4), which are much more challenging than the earlier ones.
 
 Lab 0 is an individual lab and <span style="color:Crimson;">**cannot use late tokens**</span>: a late Lab 0 gets the penalties below directly. For Labs 1–4, once your team's late tokens run out, late submissions receive penalties as follows: 1 day late, 10% deduction; 2 days late, 30% deduction; 3 days late, 60% deduction; after 4 days, no credit.
 

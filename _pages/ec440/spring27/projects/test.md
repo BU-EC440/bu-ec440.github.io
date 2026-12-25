@@ -38,7 +38,7 @@ You can also run individual tests one at a time. A given test *t* writes its out
 
 By default, each test provides feedback only at completion, not during its run. If you prefer, you can observe the progress of each test by specifying VERBOSE=1 on the <span style="color:Crimson">`make`</span> command line, as in <span style="color:Crimson">`make check VERBOSE=1`</span>. You can also provide arbitrary options to the pintos run by the tests with PINTOSOPTS='...', e.g. <span style="color:Crimson">`make check PINTOSOPTS='-j 1'`</span> to select a jitter value of 1.
 
-All of the tests and related files are in `pintos/src/tests`. Before we test your submission, we will replace the contents of that directory by a pristine, unmodified copy, to ensure that the correct tests are used. Thus, you can modify some of the tests if that helps in debugging, but we will run the originals.
+All of the tests and related files are in `pintos/src/tests`. Before we test your submission, we will replace the contents of that directory by a pristine, unmodified copy, to ensure that the correct tests are used. Thus, you can modify some of the tests if that helps in debugging, but we will run the originals. The copy we use also contains hidden tests, which test the same features as the tests you have (see [Grading](/ec440/spring27/projects/grading#testing)).
 
 ### File structure
 
@@ -68,13 +68,12 @@ Under each lab's test directory, the files can be classified as follows:
 
   bar is the name of the testing set, and the Rubric file defines which tests this set includes and their assigned scores.
 
-   For example, `src/tests/threads/Rubric.alam` defines the alarm testing set which contains all the tests for "Functionality and robustness of alarm clock" :
+   For example, `src/tests/threads/Rubric.alarm` defines the alarm testing set which contains all the tests for "Functionality and robustness of alarm clock" :
 
     ```c
     Functionality and robustness of alarm clock:
     4	alarm-single
     4	alarm-multiple
-    4	alarm-simultaneous
     4	alarm-priority
 
     1	alarm-zero
@@ -94,7 +93,40 @@ Under each lab's test directory, the files can be classified as follows:
     40.0%	tests/threads/Rubric.mlfqs
     ```
 
-See more in section [Grading](/ec440/spring27/projects/grading#tests).
+### Scoring with `make grade`
+
+<span style="color:Crimson">`make check`</span> only tells you whether each test case passes or fails. <span style="color:Crimson">`make grade`</span> runs the same tests, then weights them by the Rubric and Grading files above to compute a testing score. Taking **Lab 1: threads** as an example:
+
+In <span style="color:Crimson">`src/threads/Make.vars`</span> :
+
+```
+kernel.bin: DEFINES =
+KERNEL_SUBDIRS = threads devices lib lib/kernel $(TEST_SUBDIRS)
+TEST_SUBDIRS = tests/threads
+GRADING_FILE = $(SRCDIR)/tests/threads/Grading
+SIMULATOR = --bochs
+```
+
+<span style="color:Crimson">`TEST_SUBDIRS`</span> defines the test directories included and <span style="color:Crimson">`GRADING_FILE`</span> defines the grading file:
+
+```
+src/tests/threads/Grading :
+
+
+20.0%	tests/threads/Rubric.alarm
+40.0%	tests/threads/Rubric.priority
+40.0%	tests/threads/Rubric.mlfqs
+```
+
+<span style="color:Crimson">`make grade`</span> will compile and run all the test cases included in TEST_SUBDIRS and collect the passed scores for testing set alarm, priority and mlfqs . Then it will calculate the final grade based on the percentage defined in the grading file.
+
+>**Notes for Windows**
+>
+>In windows, if you issue <span style="color:Crimson">`make grade`</span> to check your score locally, you may encounter the error: <span style="color:Crimson">`/bin/sh: 1: ../../tests/make-grade: not found, due to the CRLF problem`</span>.
+>
+>In order to solve this problem, you can download the tool dos2unix [here](https://waterlan.home.xs4all.nl/dos2unix.html#UNIX2DOS), and follow the instructions in this [blog](http://t.csdn.cn/d3Ll2) to get you out of the trouble.
+
+See [Grading](/ec440/spring27/projects/grading#testing) for how test scores count toward your lab grade.
 
 ## 3. Debugging Tools
 
