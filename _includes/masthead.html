@@ -14,12 +14,20 @@
         <ul class="visible-links">
           {%- assign nav_links = site.data.navigation[include.term] | default: site.data.navigation.main -%}
           {%- for link in nav_links -%}
-            <li class="masthead__menu-item">
+            <li class="masthead__menu-item{% if link.children %} masthead__menu-item--dropdown{% endif %}">
               <a
                 href="{{ link.url | relative_url }}"
                 {% if link.description %} title="{{ link.description }}"{% endif %}
                 {% if link.target %} target="{{ link.target }}"{% endif %}
-              >{{ link.title }}</a>
+                {% if link.children %} aria-haspopup="true"{% endif %}
+              >{{ link.title }}{% if link.children %} <span class="dropdown-caret" aria-hidden="true">&#9662;</span>{% endif %}</a>
+              {%- if link.children %}
+              <ul class="masthead__dropdown">
+                {%- for child in link.children %}
+                <li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
             </li>
           {%- endfor -%}
         </ul>

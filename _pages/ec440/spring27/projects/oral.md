@@ -31,15 +31,31 @@ Oral checks take place on three days in the week after each deadline. On each da
 
 Explain at a level between the assignment and the code: do not repeat the assignment, and do not read your code line by line. Incomplete or evasive answers lose points.
 
+## Scoring
+
+The examiner grades each question at one of five levels:
+
+| Level | Share of the question's points | What it looks like |
+| --- | --- | --- |
+| Full | 100% | You explain how your code does it, point to the code, and say why it is correct. You handle the follow-up questions. |
+| Mostly | 80% | The right mechanism and mostly right reasoning, but you miss one point or need a hint on a follow-up. |
+| Partial | 50% | You can say what your code does but not why, or you miss the key point of the question. |
+| Minimal | 10% | A general textbook answer not tied to your code, or you can only read your code aloud. |
+| None | 0% | You cannot answer, the answer is wrong, or your code does not implement this. |
+
+* Reading your code or notes aloud is not an answer: it earns at most Partial.
+* Your answer must match your code. A correct answer that your code does not do earns at most Minimal.
+* A design different from what we expected gets full credit if it works and you can justify it.
+
 ## Lab 0
 
 * You and your Lab 1–4 teammate meet a TA or grader together. The examiner asks two questions about your kernel monitors, and you decide who answers which. If you work alone, you come alone and choose one of the two.
-* A correct answer earns the full 20%, and a partly correct answer earns partial credit.
-* <span style="color:Crimson;">**If you cannot answer it, you get 0 for Lab 0.**</span>
+* Your answer is graded at the [levels above](#scoring) and is worth 20% of Lab 0.
+* <span style="color:Crimson;">**If your answer is graded None, you get 0 for Lab 0.**</span>
 
 ## Labs 1–4
 
-There is no written design document for Labs 1–4; the oral check replaces it. Both teammates take it together; a student working alone takes it alone.
+Both teammates take it together; a student working alone takes it alone.
 
 * The examiner brings 4 questions about your team's design and code. Each oral day uses a different set of questions.
 * <span style="color:Crimson;">**Each student answers 2 of the 4 questions**</span>, worth 50 points each. You decide together who answers which. <span style="color:Crimson;">**A student working alone answers all 4**</span>, worth 25 points each.

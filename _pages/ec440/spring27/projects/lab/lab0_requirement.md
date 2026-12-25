@@ -4,6 +4,9 @@ permalink: /ec440/spring27/projects/lab0/requirement
 author_profile: false  
 classes: ec440-page
 layout: single
+toc: true
+toc_sticky: true
+toc_label: "Lab 0: Getting Real"
 ---
 
 # Project 0 Requirements

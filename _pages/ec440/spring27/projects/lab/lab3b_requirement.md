@@ -4,6 +4,9 @@ permalink: /ec440/spring27/projects/lab3b/requirement
 author_profile: false  
 classes: ec440-page
 layout: single
+toc: true
+toc_sticky: true
+toc_label: "Lab 3: Stack Growth and mmap"
 ---
 
 # Submission Instruction
@@ -19,7 +22,7 @@ Late tokens for Lab 3 are deducted automatically, as described in the [Part A re
 
 ## Task 0: Prepare for the Oral Check
 
-* There is no written design document. After the deadline, the TA asks you about your team's design and code in the oral check. Both teammates take it together. The TA brings 4 questions, and each of you answers 2 of them, 50 points each. If you work alone, you answer all 4. An oral score below 50 means 0 for the whole lab (see the [grading page](/ec440/spring27/projects/oral#labs-14)). We do not publish the questions in advance.
+* After the deadline, a TA or grader asks you about your team's design and code in the oral check. Both teammates take it together. The examiner brings 4 questions, and each of you answers 2 of them, 50 points each. If you work alone, you answer all 4. An oral score below 50 means 0 for the whole lab (see [Oral Checks](/ec440/spring27/projects/oral#labs-14)). We do not publish the questions in advance.
 * See [Oral Checks](/ec440/spring27/projects/oral#lab-3-virtual-memory) for what we ask about this lab, and [Sample Design Answers](../reference/documentation.md) for the level of detail we expect.
 
 <div class="notice--success" markdown="1">
