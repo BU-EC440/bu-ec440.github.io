@@ -15,7 +15,7 @@ toc_label: "Lab 0: Getting Real"
 
 Before you turn in your project, you must copy the [project 0 design document template](./real_tmpl0.txt) into your source tree under the name pintos/src/p0/DESIGNDOC and fill it in.
 
-After the deadline, you and your Lab 1–4 teammate meet a TA together for the oral check. The TA asks two questions about your kernel monitors, and you decide who answers which. A correct answer earns the full oral credit (20% of Lab 0), and a partly correct answer earns partial credit. If you cannot answer it, you get 0 for Lab 0. You may retake it once, within a week; if you pass, you get back your kernel monitor and DESIGNDOC scores, but your oral score stays 0. See the [grading page](/ec440/spring27/projects/oral#lab-0). Lab 0 is graded on your kernel monitor (40%), your DESIGNDOC (40%), and the oral check (20%).
+After the deadline, you and your Lab 1–4 teammate meet a TA together for the oral check. The TA asks two questions about your kernel monitors, and you decide who answers which. A correct answer earns the full oral credit (20% of Lab 0), and a partly correct answer earns partial credit. If you cannot answer it, you get 0 for Lab 0. You may retake it once, within a week; if you pass, Lab 0 is graded as usual, but your score is capped at 80%. See the [grading page](/ec440/spring27/projects/oral#lab-0). Lab 0 is graded on your kernel monitor (40%), your DESIGNDOC (40%), and the oral check (20%).
 
 ## 1. Booting Pintos
 

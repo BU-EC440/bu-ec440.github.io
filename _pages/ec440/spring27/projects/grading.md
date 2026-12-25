@@ -33,7 +33,7 @@ Lab 0 has no automated tests. The TA runs your kernel monitor and reads your DES
 
 ## Oral check
 
-After each lab's deadline, you take an oral check on your own code with a TA or grader. It is 40% of each of Labs 1–4 and 20% of Lab 0. <span style="color:Crimson;">**If you fail the oral check, you get 0 for the whole lab, tests included.**</span> See [Oral Checks](/ec440/spring27/projects/oral) for scheduling, the rules for each lab, and what we ask.
+After each lab's deadline, you take an oral check on your own code with a TA or grader. It is 40% of each of Labs 1–4 and 20% of Lab 0. <span style="color:Crimson;">**If you fail the oral check, you get 0 for the whole lab, tests included.**</span> You may retake a failed oral check once; if you pass the retake, your lab score is capped at 80%. See [Oral Checks](/ec440/spring27/projects/oral) for scheduling, the rules for each lab, and what we ask.
 
 ## Lab 0
 

@@ -27,7 +27,7 @@ Oral checks take place on three days in the week after each deadline. On each da
    You may look at your own code and your own notes. <span style="color:Crimson;">**You may not use AI tools or the internet.**</span>
 5. The examiner asks follow-up questions about your code, for example why a line is there or what would happen if it changed.
 6. The examiner records a score and a short note for each question.
-7. If you fail (see [Lab 0](#lab-0) and [Labs 1–4](#labs-14)), you may retake the oral check once, within a week, with the TA. If you pass the retake, you get back the rest of the lab's score (tests, or kernel monitor and DESIGNDOC for Lab 0), but your oral score stays at the score from your first attempt.
+7. If you fail (see [Lab 0](#lab-0) and [Labs 1–4](#labs-14)), you may retake the oral check once, within a week, with the TA. If you pass the retake, the lab is graded as usual with your retake oral score, but <span style="color:Crimson;">**your lab score is capped at 80%**</span>.
 
 Explain at a level between the assignment and the code: do not repeat the assignment, and do not read your code line by line. Incomplete or evasive answers lose points.
 
