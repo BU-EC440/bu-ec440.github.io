@@ -37,23 +37,18 @@ If everything goes well, you will enter a bash shell.
 
 Now you own a tiny Ubuntu OS inside your host computer, and you can shut it down easily by `Ctrl+d` or type `exit + enter`. You can check that it has exited by running `docker ps -a`.
 
-> **Note:**
-> If your computer runs macOS, you may encounter issues with Docker due to unsupported system calls in macOS's virtualization framework.
+> **Note for Apple Silicon Macs (M1 and later):**
+> Docker Desktop runs this x86 image with Rosetta by default, and QEMU does not work under Rosetta: `pintos --qemu` fails with `rosetta error: Unimplemented syscall number 282`. Labs 0, 2, 3, and 4 use QEMU. To fix it, open Docker Desktop **Settings → General**, uncheck **Use Rosetta for x86_64/amd64 emulation on Apple Silicon**, and click **Apply & restart**. Intel Macs are not affected.
 
 ### Option B (recommended for macOS and Windows): Virtual Machine
 
-For macOS users, Docker may not work as expected. If you encounter issues, you can use a virtual machine for development. We provides a [UTM](https://mac.getutm.app/) running Ubuntu 18.04 with the necessary toolchain installed. You can download the image [here](https://bushare-my.sharepoint.com/:u:/g/personal/yigongh_bu_edu/EZX92xAMrqFHkl3Jh-CVswUBQQ1qfGbXlqcWqPoIEfHBuA). The image is large (5 GB), so the download may take some time. The initial login password is `buec440`.
+If Docker does not work for you, you can use a virtual machine for development. We provides a [UTM](https://mac.getutm.app/) running Ubuntu 18.04 with the necessary toolchain installed. You can download the image [here](https://bushare-my.sharepoint.com/:u:/g/personal/yigongh_bu_edu/EZX92xAMrqFHkl3Jh-CVswUBQQ1qfGbXlqcWqPoIEfHBuA). The image is large (5 GB), so the download may take some time. The initial login password is `buec440`.
 
 ### Option C: Build Your Own Machine
 
 * If you computer runs Linux, it is the perfect development environment for Pintos. In terms of suitable Linux distributions, Ubuntu 18.04 is what we use. But you may also try other distributions like Ubuntu 24.04 or Fedora.
 * If your computer runs macOS, it should work too. Follow step 2 below to build the toolchain, enabling native compilation of Pintos on macOS. However, the virtual machine option is recommended as native compilation may encounter issues. Feel free to choose the option that best suits your needs.
 * If you are using a Windows machine, however, we recommend you to install a Linux virtual machine.
-
-### Option D: SCC Machine
-
-TBD
-
 
 ## 2. Compiler Toolchain
 
