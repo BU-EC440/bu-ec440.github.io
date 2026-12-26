@@ -28,20 +28,20 @@ Dates follow the [BU Spring 2027 academic calendar](https://www.bu.edu/reg/calen
 | Week 6 | 02/22 Mon | Deadlock | [Chapter 32](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) |  |
 |  | 02/24 Wed | Virtual Memory I | [Chapter 15](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-mechanism.pdf), [Chapter 16](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf), [Chapter 18](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) |  |
 | Week 7 | 03/01 Mon | Virtual Memory II | [Chapter 19](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf), [Chapter 20](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf) |  |
-|  | 03/03 Wed | Page Replacement | [Chapter 21](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf), [Chapter 22](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf), [Chapter 23](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-vax.pdf) |  |
+|  | 03/03 Wed | Lab day (Lab 2) |  |  |
 |  | 03/05 Fri | Lab 3 Overview (discussion section) |  | Lab 3 released |
 | Week 8 | 03/06 – 03/14 | Spring Recess |  | Food, sleep, lots of it |
-| Week 9 | 03/15 Mon | Lab day (Lab 2) |  | <span style="color:red">Lab 2 due</span> |
+| Week 9 | 03/15 Mon | Midterm Review |  | <span style="color:red">Lab 2 due</span> |
 |  | 03/17 Wed | <span style="color:red">**Midterm Exam**</span> |  |  |
-| Week 10 | 03/22 Mon | Dynamic Memory Allocation | [Chapter 14](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf), [Chapter 17](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf), [paper](./slides/wilson.pdf) |  |
-|  | 03/24 Wed | I/O and Disks | [Chapter 36](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf), [Chapter 37](https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf) |  |
-| Week 11 | 03/29 Mon | File Systems | [Chapter 39](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) |  |
-|  | 03/31 Wed | File Systems II | [Chapter 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) |  |
+| Week 10 | 03/22 Mon | Page Replacement | [Chapter 21](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf), [Chapter 22](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf), [Chapter 23](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-vax.pdf) |  |
+|  | 03/24 Wed | Dynamic Memory Allocation | [Chapter 14](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf), [Chapter 17](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf), [paper](./slides/wilson.pdf) |  |
+| Week 11 | 03/29 Mon | I/O and Disks | [Chapter 36](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf), [Chapter 37](https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf) |  |
+|  | 03/31 Wed | File Systems | [Chapter 39](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) |  |
 | Week 12 | 04/05 Mon | Lab day (Lab 3) |  | <span style="color:red">Lab 3 due</span>, Lab 4 released |
-|  | 04/07 Wed | File Systems III (FFS) | [Chapter 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf) |  |
+|  | 04/07 Wed | File Systems II | [Chapter 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) |  |
 |  | 04/09 Fri | Lab 4 Overview (discussion section) |  |  |
-| Week 13 | 04/12 Mon | Crash Consistency and LFS | [Chapter 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
-|  | 04/14 Wed | System Reliability and Static Analysis |  |  |
+| Week 13 | 04/12 Mon | File Systems III (FFS) | [Chapter 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf) |  |
+|  | 04/14 Wed | Crash Consistency and LFS | [Chapter 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
 | Week 14 | 04/19 Mon | Patriots' Day, no class |  |  |
 |  | 04/21 Wed | Distributed Systems | [Chapter 48](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf), [Chapter 49](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf) |  |
 | Week 15 | 04/26 Mon | OS for ML Systems |  |  |
