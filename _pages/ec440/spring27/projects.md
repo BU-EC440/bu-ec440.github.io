@@ -58,7 +58,7 @@ Before running the lab, please review the [Getting Started](#getting-started) se
 
 ## Groups
 
-Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by the Lab 1 release (02/03)**</span> so we can create your team repository (see [Getting Started](#getting-started)).
+Lab 0 is an individual project. From Lab 1 and onwards, you work in teams of two. <span style="color:Crimson;">**A team has at most two students.**</span> We will overlap Lab 0 with the stage of forming groups. So start talking with your classmates around once the course begins! <span style="color:Crimson;">**Sign up your team by 02/03**</span> so we can create your team repository (see [Getting Started](#getting-started)).
 
 You may also choose to do Labs 1–4 alone. If you do all of Labs 1–4 by yourself, you get a <span style="color:Crimson;">**20% bonus**</span> on your Lab 1–4 scores, with no cap: a lab score can go above 100%. To work alone, fill in the same team sign-up form by 02/03 and choose "Alone". You then take the oral checks by yourself, and in Labs 1–4 you answer all 4 oral questions instead of 2.
 
@@ -71,7 +71,7 @@ Before you can compile and develop on Pintos, please read the [setup guide](./pr
 We create a private GitHub repository for you in the [BU-EC440](https://github.com/BU-EC440) organization, with the Pintos starter code already in it. You do all your work and hand-in branches there.
 
 * **Lab 0 (individual).** <span style="color:Crimson;">**In the first week (by 01/22)**</span>, submit your GitHub username through the [GitHub username form](https://docs.google.com/forms/d/e/1FAIpQLSfbLrrHcMDZkOxgiBNzmi6X4ZZH1sU3wvWZJIkw1d4BvjD8lA/viewform). We create the repository <span style="color:Crimson">`BU-EC440/s27-lab0-<username>`</span> and send you an invitation. Accept it from your email or from [github.com/BU-EC440](https://github.com/BU-EC440).
-* **Labs 1–4 (team).** Once your team is formed, one member submits the team through the [team sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSfZZos3VgjfdDTZOP2ML74t-mwCiJLAu2HJIr-ClL7akMH_DQ/viewform) by the Lab 1 release (02/03). We create one team repository <span style="color:Crimson">`BU-EC440/s27-pintos-<team>`</span> and invite every member.
+* **Labs 1–4 (team).** Once your team is formed, one member submits the team through the [team sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSfZZos3VgjfdDTZOP2ML74t-mwCiJLAu2HJIr-ClL7akMH_DQ/viewform) by 02/03. We create one team repository <span style="color:Crimson">`BU-EC440/s27-pintos-<team>`</span> and invite every member.
 
 Then clone your repository, for example:
 

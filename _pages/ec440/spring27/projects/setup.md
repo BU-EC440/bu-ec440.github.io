@@ -85,7 +85,7 @@ When you are building the toolchain from source, to distinguish the new toolchai
 * For Ubuntu, you can install these packages with
 
 ```
-$ sudo apt-get install build-essential automake git libncurses5-dev texinfo wget
+$ sudo apt-get install build-essential automake git libncurses5-dev libexpat1-dev texinfo wget
 ```
 
 * For macOS, first you should have the command-line tools in Xcode installed:

@@ -14,7 +14,7 @@ Dates follow the [BU Spring 2027 academic calendar](https://www.bu.edu/reg/calen
 |--------|----------|--------------------|-----------------------------------------|--------|
 | Week 1 | 01/20 Wed | Course Introduction | [Chapter 1](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-threeeasy.pdf), [Chapter 2](https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf) | Lab 0 released |
 |  | 01/22 Fri | Lab 0 Overview (discussion section) |  |  |
-| Week 2 | 01/25 Mon | Compiling, Linking and Loading |  |  |
+| Week 2 | 01/25 Mon | Compiling, Linking and Loading | [Beginner's Guide to Linkers](https://www.lurklurk.org/linkers/linkers.html), [How programs get run](https://lwn.net/Articles/630727/), [ELF binaries](https://lwn.net/Articles/631631/), Lab 2 Background [§5](./projects/lab2/background#5-80x86-calling-convention) <br> *Optional*: [PCASM Ch. 4](https://www.cs.jhu.edu/~huang/cs318/fall21/project/specs/pcasm-book.pdf), CS:APP Ch. 7 |  |
 |  | 01/27 Wed | Architectural Support | [Chapter 6](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf) |  |
 | Week 3 | 02/01 Mon | Processes | [Chapter 4](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf), [Chapter 5](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) <br> *Optional*: [A fork() in the road](https://dl.acm.org/doi/pdf/10.1145/3317550.3321435) | <span style="color:red">Lab 0 due</span>, Lab 1 released |
 |  | 02/03 Wed | Threads | Code: [minish.c](./code/minish.c), [redirsh.c](./code/redirsh.c) <br> [Chapter 26](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf), [Chapter 27](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf) |  |
