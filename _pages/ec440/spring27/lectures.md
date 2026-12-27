@@ -40,7 +40,7 @@ Dates follow the [BU Spring 2027 academic calendar](https://www.bu.edu/reg/calen
 | Week 12 | 04/05 Mon | Lab day (Lab 3) |  | <span style="color:red">Lab 3 due</span>, Lab 4 released |
 |  | 04/07 Wed | File Systems II | [Chapter 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) |  |
 |  | 04/09 Fri | Lab 4 Overview (discussion section) |  |  |
-| Week 13 | 04/12 Mon | File System Performance: FFS and LFS | [Chapter 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
+| Week 13 | 04/12 Mon | File Systems III (FFS and LFS) | [Chapter 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf), [Chapter 43](https://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf) |  |
 |  | 04/14 Wed | Crash Consistency and Journaling | [Chapter 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf) |  |
 | Week 14 | 04/19 Mon | Patriots' Day, no class |  |  |
 |  | 04/21 Wed | Distributed Systems | [Chapter 48](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf), [Chapter 49](https://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf) |  |
